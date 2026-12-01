@@ -1,0 +1,3305 @@
+[
+ {
+  "registro": {
+   "dificultad_asignatura": 1,
+   "trabaja": 0,
+   "asignaturas_reprobadas_previas": 0,
+   "asistencia_pct": 45,
+   "inasistencias": 2,
+   "actividades_completadas_pct": 90,
+   "ejercicios_correctos_pct": 77,
+   "comprension_tema": 2,
+   "horas_sueno": 6.9,
+   "dias_a_proxima_evaluacion": 19,
+   "jornada": "diurna",
+   "asignatura": "Calculo Diferencial"
+  },
+  "notas": {},
+  "esquema": "0-10 (3 parciales iguales)",
+  "umbral": 0.3,
+  "crudo": {
+   "prob": 0.3913512019326528,
+   "reg_final_ref": 3.5718216457822427,
+   "reg_siguiente_ref": 3.5980212545893173,
+   "cluster": 1
+  },
+  "salida": {
+   "asignatura": "Calculo Diferencial",
+   "esquema": "0-10 (3 parciales iguales)",
+   "cortes_conocidos": 0,
+   "etapa_modelo": 0,
+   "prob_riesgo": 0.391,
+   "nivel_riesgo": "alto",
+   "alerta": true,
+   "cluster": 1,
+   "perfil": "pocas horas y baja constancia",
+   "nota_final_prevista": 7.14,
+   "letra_prevista": null,
+   "cortes_previstos": {
+    "Parcial 1": 7.2,
+    "Parcial 2": 7.12,
+    "Parcial 3": 7.12
+   },
+   "promedio_actual": null,
+   "evaluado": 0,
+   "promedio_necesario_para_aprobar": 6.0,
+   "por_corte": {
+    "Parcial 1": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 6.0,
+     "pendientes": 1
+    },
+    "Parcial 2": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 6.0,
+     "pendientes": 1
+    },
+    "Parcial 3": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 6.0,
+     "pendientes": 1
+    }
+   },
+   "recomendaciones": [
+    "Prioriza Calculo Diferencial: necesitas 6.00 en cada nota pendiente para aprobar la asignatura (nota final prevista: 7.14).",
+    "Refuerza el tema con tutoría o asesoría del profesor: tu comprensión es 2/5 (mediana 3/5).",
+    "Sube tu asistencia: estás en 45 % (mediana 87 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 4,
+   "dificultad_asignatura": 5,
+   "trabaja": 0,
+   "asignaturas_reprobadas_previas": 3,
+   "horas_estudio_semana": 8.6,
+   "asistencia_pct": 77,
+   "actividades_completadas_pct": 51,
+   "ejercicios_correctos_pct": 94,
+   "comprension_tema": 1,
+   "horas_sueno": 6.6,
+   "jornada": "nocturna",
+   "asignatura": "Bases de Datos"
+  },
+  "notas": {},
+  "esquema": "Institucional 0-5 (3 seguimientos)",
+  "umbral": 0.5,
+  "crudo": {
+   "prob": 0.7056948266229437,
+   "reg_final_ref": 3.0276999955687076,
+   "reg_siguiente_ref": 3.007250971172093,
+   "cluster": 1
+  },
+  "salida": {
+   "asignatura": "Bases de Datos",
+   "esquema": "Institucional 0-5 (3 seguimientos)",
+   "cortes_conocidos": 0,
+   "etapa_modelo": 0,
+   "prob_riesgo": 0.706,
+   "nivel_riesgo": "alto",
+   "alerta": true,
+   "cluster": 1,
+   "perfil": "pocas horas y baja constancia",
+   "nota_final_prevista": 3.03,
+   "letra_prevista": null,
+   "cortes_previstos": {
+    "Seguimiento 1": 3.01,
+    "Seguimiento 2": 3.04,
+    "Seguimiento 3": 3.04
+   },
+   "promedio_actual": null,
+   "evaluado": 0,
+   "promedio_necesario_para_aprobar": 3.0,
+   "por_corte": {
+    "Seguimiento 1": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 3.0,
+     "pendientes": 3
+    },
+    "Seguimiento 2": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 3.0,
+     "pendientes": 3
+    },
+    "Seguimiento 3": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 3.0,
+     "pendientes": 4
+    }
+   },
+   "recomendaciones": [
+    "Prioriza Bases de Datos: necesitas 3.00 en cada nota pendiente para aprobar la asignatura (nota final prevista: 3.03).",
+    "Refuerza el tema con tutoría o asesoría del profesor: tu comprensión es 1/5 (mediana 3/5).",
+    "Ponte al día con las actividades: llevas 51 % entregadas (mediana 77 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 7,
+   "dificultad_asignatura": 4,
+   "trabaja": 1,
+   "asignaturas_reprobadas_previas": 2,
+   "actividades_completadas_pct": 73,
+   "comprension_tema": 4,
+   "dias_a_proxima_evaluacion": 6,
+   "jornada": "diurna",
+   "asignatura": "Calculo Diferencial"
+  },
+  "notas": {},
+  "esquema": "0-5 (3 cortes 30/30/40)",
+  "umbral": 0.7,
+  "crudo": {
+   "prob": 0.2161997800246156,
+   "reg_final_ref": 3.752260598311444,
+   "reg_siguiente_ref": 3.760355270197875,
+   "cluster": 2
+  },
+  "salida": {
+   "asignatura": "Calculo Diferencial",
+   "esquema": "0-5 (3 cortes 30/30/40)",
+   "cortes_conocidos": 0,
+   "etapa_modelo": 0,
+   "prob_riesgo": 0.216,
+   "nivel_riesgo": "bajo",
+   "alerta": false,
+   "cluster": 2,
+   "perfil": "estudio constante y dominio",
+   "nota_final_prevista": 3.75,
+   "letra_prevista": null,
+   "cortes_previstos": {
+    "Corte 1": 3.76,
+    "Corte 2": 3.75,
+    "Corte 3": 3.75
+   },
+   "promedio_actual": null,
+   "evaluado": 0,
+   "promedio_necesario_para_aprobar": 3.0,
+   "por_corte": {
+    "Corte 1": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 3.0,
+     "pendientes": 1
+    },
+    "Corte 2": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 3.0,
+     "pendientes": 1
+    },
+    "Corte 3": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 3.0,
+     "pendientes": 1
+    }
+   },
+   "recomendaciones": [
+    "Ponte al día con las actividades: llevas 73 % entregadas (mediana 77 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 10,
+   "dificultad_asignatura": 2,
+   "trabaja": 0,
+   "asignaturas_reprobadas_previas": 6,
+   "horas_estudio_semana": 17.5,
+   "asistencia_pct": 65,
+   "inasistencias": 12,
+   "actividades_completadas_pct": 71,
+   "ejercicios_correctos_pct": 13,
+   "horas_sueno": 4.5,
+   "dias_a_proxima_evaluacion": 4,
+   "jornada": "diurna",
+   "asignatura": "Bases de Datos"
+  },
+  "notas": {},
+  "esquema": "0-100 (25/25/50)",
+  "umbral": 0.7,
+  "crudo": {
+   "prob": 0.6430018027180384,
+   "reg_final_ref": 3.0388972748174363,
+   "reg_siguiente_ref": 3.0077002726073183,
+   "cluster": 0
+  },
+  "salida": {
+   "asignatura": "Bases de Datos",
+   "esquema": "0-100 (25/25/50)",
+   "cortes_conocidos": 0,
+   "etapa_modelo": 0,
+   "prob_riesgo": 0.643,
+   "nivel_riesgo": "medio",
+   "alerta": false,
+   "cluster": 0,
+   "perfil": "esfuerzo alto, baja comprensión",
+   "nota_final_prevista": 60.78,
+   "letra_prevista": null,
+   "cortes_previstos": {
+    "Parcial 1": 60.15,
+    "Parcial 2": 60.99,
+    "Final": 60.99
+   },
+   "promedio_actual": null,
+   "evaluado": 0,
+   "promedio_necesario_para_aprobar": 60.0,
+   "por_corte": {
+    "Parcial 1": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 60.0,
+     "pendientes": 1
+    },
+    "Parcial 2": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 60.0,
+     "pendientes": 1
+    },
+    "Final": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 60.0,
+     "pendientes": 1
+    }
+   },
+   "recomendaciones": [
+    "Practica más ejercicios del tema y revisa cada error: aciertas 13 % (la mediana es 54 %).",
+    "Ponte al día con las actividades: llevas 71 % entregadas (mediana 77 %).",
+    "Sube tu asistencia: estás en 65 % (mediana 87 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 6,
+   "dificultad_asignatura": 4,
+   "trabaja": 1,
+   "horas_estudio_semana": 9.7,
+   "asistencia_pct": 46,
+   "inasistencias": 8,
+   "actividades_completadas_pct": 40,
+   "ejercicios_correctos_pct": 31,
+   "horas_sueno": 4.7,
+   "dias_a_proxima_evaluacion": 1,
+   "jornada": "nocturna",
+   "asignatura": "Bases de Datos"
+  },
+  "notas": {},
+  "esquema": "0-5 (3 cortes 30/30/40)",
+  "umbral": 0.5,
+  "crudo": {
+   "prob": 0.5992285489513699,
+   "reg_final_ref": 3.2806080595457514,
+   "reg_siguiente_ref": 3.3003214883222682,
+   "cluster": 1
+  },
+  "salida": {
+   "asignatura": "Bases de Datos",
+   "esquema": "0-5 (3 cortes 30/30/40)",
+   "cortes_conocidos": 0,
+   "etapa_modelo": 0,
+   "prob_riesgo": 0.599,
+   "nivel_riesgo": "alto",
+   "alerta": true,
+   "cluster": 1,
+   "perfil": "pocas horas y baja constancia",
+   "nota_final_prevista": 3.28,
+   "letra_prevista": null,
+   "cortes_previstos": {
+    "Corte 1": 3.3,
+    "Corte 2": 3.27,
+    "Corte 3": 3.27
+   },
+   "promedio_actual": null,
+   "evaluado": 0,
+   "promedio_necesario_para_aprobar": 3.0,
+   "por_corte": {
+    "Corte 1": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 3.0,
+     "pendientes": 1
+    },
+    "Corte 2": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 3.0,
+     "pendientes": 1
+    },
+    "Corte 3": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 3.0,
+     "pendientes": 1
+    }
+   },
+   "recomendaciones": [
+    "Prioriza Bases de Datos: necesitas 3.00 en cada nota pendiente para aprobar la asignatura (nota final prevista: 3.28).",
+    "Practica más ejercicios del tema y revisa cada error: aciertas 31 % (la mediana es 54 %).",
+    "Ponte al día con las actividades: llevas 40 % entregadas (mediana 77 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 4,
+   "asignaturas_reprobadas_previas": 1,
+   "horas_estudio_semana": 9.9,
+   "asistencia_pct": 41,
+   "inasistencias": 15,
+   "actividades_completadas_pct": 97,
+   "comprension_tema": 3,
+   "dias_a_proxima_evaluacion": 8,
+   "jornada": "nocturna",
+   "asignatura": "Ingles"
+  },
+  "notas": {},
+  "esquema": "Letras A-F (40/60)",
+  "umbral": null,
+  "crudo": {
+   "prob": 0.42029614527722126,
+   "reg_final_ref": 3.5437261929839434,
+   "reg_siguiente_ref": 3.5838543548210917,
+   "cluster": 1
+  },
+  "salida": {
+   "asignatura": "Ingles",
+   "esquema": "Letras A-F (40/60)",
+   "cortes_conocidos": 0,
+   "etapa_modelo": 0,
+   "prob_riesgo": 0.42,
+   "nivel_riesgo": "medio",
+   "alerta": false,
+   "cluster": 1,
+   "perfil": "pocas horas y baja constancia",
+   "nota_final_prevista": 2.54,
+   "letra_prevista": "C",
+   "cortes_previstos": {
+    "Midterm": 2.58,
+    "Final": 2.52
+   },
+   "promedio_actual": null,
+   "evaluado": 0,
+   "promedio_necesario_para_aprobar": 2.0,
+   "por_corte": {
+    "Midterm": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 2.0,
+     "pendientes": 1
+    },
+    "Final": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 2.0,
+     "pendientes": 1
+    }
+   },
+   "recomendaciones": [
+    "Sube tu asistencia: estás en 41 % (mediana 87 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "dificultad_asignatura": 1,
+   "asignaturas_reprobadas_previas": 3,
+   "horas_estudio_semana": 15.0,
+   "asistencia_pct": 51,
+   "inasistencias": 10,
+   "actividades_completadas_pct": 70,
+   "ejercicios_correctos_pct": 100,
+   "horas_sueno": 4.9,
+   "dias_a_proxima_evaluacion": 5,
+   "jornada": "nocturna",
+   "asignatura": "Algebra Lineal"
+  },
+  "notas": {},
+  "esquema": "0-20 (3 periodos, UCI)",
+  "umbral": 0.3,
+  "crudo": {
+   "prob": 0.31770278222289916,
+   "reg_final_ref": 3.7995676939976297,
+   "reg_siguiente_ref": 3.823175332006299,
+   "cluster": 2
+  },
+  "salida": {
+   "asignatura": "Algebra Lineal",
+   "esquema": "0-20 (3 periodos, UCI)",
+   "cortes_conocidos": 0,
+   "etapa_modelo": 0,
+   "prob_riesgo": 0.318,
+   "nivel_riesgo": "alto",
+   "alerta": true,
+   "cluster": 2,
+   "perfil": "estudio constante y dominio",
+   "nota_final_prevista": 14.0,
+   "letra_prevista": null,
+   "cortes_previstos": {
+    "G1": 14.12,
+    "G2": 13.94,
+    "G3": 13.94
+   },
+   "promedio_actual": null,
+   "evaluado": 0,
+   "promedio_necesario_para_aprobar": 10.0,
+   "por_corte": {
+    "G1": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 10.0,
+     "pendientes": 1
+    },
+    "G2": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 10.0,
+     "pendientes": 1
+    },
+    "G3": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 10.0,
+     "pendientes": 1
+    }
+   },
+   "recomendaciones": [
+    "Prioriza Algebra Lineal: necesitas 10.00 en cada nota pendiente para aprobar la asignatura (nota final prevista: 14.00).",
+    "Ponte al día con las actividades: llevas 70 % entregadas (mediana 77 %).",
+    "Sube tu asistencia: estás en 51 % (mediana 87 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 2,
+   "dificultad_asignatura": 2,
+   "trabaja": 0,
+   "horas_estudio_semana": 5.0,
+   "asistencia_pct": 55,
+   "inasistencias": 10,
+   "actividades_completadas_pct": 73,
+   "comprension_tema": 3,
+   "dias_a_proxima_evaluacion": 27,
+   "asignatura": "Materia inventada"
+  },
+  "notas": {},
+  "esquema": "Institucional 0-5 (3 seguimientos)",
+  "umbral": null,
+  "crudo": {
+   "prob": 0.359548761091481,
+   "reg_final_ref": 3.5580762072429652,
+   "reg_siguiente_ref": 3.6579819905377637,
+   "cluster": 1
+  },
+  "salida": {
+   "asignatura": "Materia inventada",
+   "esquema": "Institucional 0-5 (3 seguimientos)",
+   "cortes_conocidos": 0,
+   "etapa_modelo": 0,
+   "prob_riesgo": 0.36,
+   "nivel_riesgo": "medio",
+   "alerta": false,
+   "cluster": 1,
+   "perfil": "pocas horas y baja constancia",
+   "nota_final_prevista": 3.56,
+   "letra_prevista": null,
+   "cortes_previstos": {
+    "Seguimiento 1": 3.66,
+    "Seguimiento 2": 3.52,
+    "Seguimiento 3": 3.52
+   },
+   "promedio_actual": null,
+   "evaluado": 0,
+   "promedio_necesario_para_aprobar": 3.0,
+   "por_corte": {
+    "Seguimiento 1": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 3.0,
+     "pendientes": 3
+    },
+    "Seguimiento 2": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 3.0,
+     "pendientes": 3
+    },
+    "Seguimiento 3": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 3.0,
+     "pendientes": 4
+    }
+   },
+   "recomendaciones": [
+    "Sube tu asistencia: estás en 55 % (mediana 87 %).",
+    "Ponte al día con las actividades: llevas 73 % entregadas (mediana 77 %).",
+    "Aumenta las horas de estudio semanales: 5.0 h (mediana 7.0 h)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 8,
+   "dificultad_asignatura": 1,
+   "trabaja": 1,
+   "asignaturas_reprobadas_previas": 4,
+   "horas_estudio_semana": 15.7,
+   "asistencia_pct": 75,
+   "inasistencias": 6,
+   "actividades_completadas_pct": 32,
+   "ejercicios_correctos_pct": 76,
+   "comprension_tema": 1,
+   "horas_sueno": 7.1,
+   "dias_a_proxima_evaluacion": 17,
+   "jornada": "nocturna"
+  },
+  "notas": {
+   "Corte 1": 4.26835264026032,
+   "Corte 2": 4.178264825268098,
+   "Corte 3": 2.1077655816078136
+  },
+  "esquema": "0-5 (3 cortes 30/30/40)",
+  "umbral": 0.5,
+  "crudo": {
+   "prob": 0.6732020122221457,
+   "reg_final_ref": 3.1000361113845045,
+   "reg_siguiente_ref": null,
+   "cluster": 1
+  },
+  "salida": {
+   "asignatura": null,
+   "esquema": "0-5 (3 cortes 30/30/40)",
+   "cortes_conocidos": 3,
+   "etapa_modelo": 2,
+   "prob_riesgo": 0.0,
+   "nivel_riesgo": "bajo",
+   "alerta": false,
+   "cluster": 1,
+   "perfil": "pocas horas y baja constancia",
+   "nota_final_prevista": 3.38,
+   "letra_prevista": null,
+   "cortes_previstos": {},
+   "promedio_actual": 3.38,
+   "evaluado": 1.0,
+   "promedio_necesario_para_aprobar": null,
+   "por_corte": {
+    "Corte 1": {
+     "promedio_actual": 4.268,
+     "evaluado": 1.0,
+     "acumulado": 4.268,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Corte 2": {
+     "promedio_actual": 4.178,
+     "evaluado": 1.0,
+     "acumulado": 4.178,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Corte 3": {
+     "promedio_actual": 2.108,
+     "evaluado": 1.0,
+     "acumulado": 2.108,
+     "necesario": null,
+     "pendientes": 0
+    }
+   },
+   "recomendaciones": [
+    "Refuerza el tema con tutoría o asesoría del profesor: tu comprensión es 1/5 (mediana 3/5).",
+    "Ponte al día con las actividades: llevas 32 % entregadas (mediana 77 %).",
+    "Sube tu asistencia: estás en 75 % (mediana 87 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 2,
+   "dificultad_asignatura": 3,
+   "trabaja": 0,
+   "asignaturas_reprobadas_previas": 1,
+   "horas_estudio_semana": 15.7,
+   "inasistencias": 11,
+   "actividades_completadas_pct": 37,
+   "comprension_tema": 1,
+   "horas_sueno": 6.4,
+   "asignatura": "Algebra Lineal"
+  },
+  "notas": {
+   "G1": 5.194829280523932,
+   "G2": 10.810753717124921,
+   "G3": 9.404581018027022
+  },
+  "esquema": "0-20 (3 periodos, UCI)",
+  "umbral": 0.5,
+  "crudo": {
+   "prob": 0.7904716655191534,
+   "reg_final_ref": 2.9734480562223964,
+   "reg_siguiente_ref": null,
+   "cluster": 0
+  },
+  "salida": {
+   "asignatura": "Algebra Lineal",
+   "esquema": "0-20 (3 periodos, UCI)",
+   "cortes_conocidos": 3,
+   "etapa_modelo": 2,
+   "prob_riesgo": 1.0,
+   "nivel_riesgo": "alto",
+   "alerta": true,
+   "cluster": 0,
+   "perfil": "esfuerzo alto, baja comprensión",
+   "nota_final_prevista": 8.47,
+   "letra_prevista": null,
+   "cortes_previstos": {},
+   "promedio_actual": 8.47,
+   "evaluado": 1.0,
+   "promedio_necesario_para_aprobar": null,
+   "por_corte": {
+    "G1": {
+     "promedio_actual": 5.195,
+     "evaluado": 1.0,
+     "acumulado": 5.195,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "G2": {
+     "promedio_actual": 10.811,
+     "evaluado": 1.0,
+     "acumulado": 10.811,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "G3": {
+     "promedio_actual": 9.405,
+     "evaluado": 1.0,
+     "acumulado": 9.405,
+     "necesario": null,
+     "pendientes": 0
+    }
+   },
+   "recomendaciones": [
+    "Prioriza Algebra Lineal: la nota final ya está definida y no alcanza el aprobado.",
+    "Refuerza el tema con tutoría o asesoría del profesor: tu comprensión es 1/5 (mediana 3/5). Ya dedicas muchas horas: cambia el método (ejercicios guiados, explicar en voz alta) más que estudiar más.",
+    "Ponte al día con las actividades: llevas 37 % entregadas (mediana 77 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 9,
+   "dificultad_asignatura": 5,
+   "asignaturas_reprobadas_previas": 6,
+   "horas_estudio_semana": 17.5,
+   "asistencia_pct": 57,
+   "inasistencias": 5,
+   "actividades_completadas_pct": 36,
+   "horas_sueno": 8.7,
+   "dias_a_proxima_evaluacion": 18
+  },
+  "notas": {
+   "Seguimiento 1": {
+    "Lectura previa": [
+     4.48,
+     0.08,
+     1.3
+    ],
+    "Competencias específicas": 4.31,
+    "Actividades académicas": [
+     null,
+     4.58
+    ]
+   },
+   "Seguimiento 2": {
+    "Proyecto de aula": null,
+    "Competencias específicas": 1.56,
+    "Actividades académicas": 2.5
+   }
+  },
+  "esquema": "Institucional 0-5 (3 seguimientos)",
+  "umbral": 0.5,
+  "crudo": {
+   "prob": 0.7878019488127973,
+   "reg_final_ref": 2.9702638723004227,
+   "reg_siguiente_ref": null,
+   "cluster": 1
+  },
+  "salida": {
+   "asignatura": null,
+   "esquema": "Institucional 0-5 (3 seguimientos)",
+   "cortes_conocidos": 2,
+   "etapa_modelo": 2,
+   "prob_riesgo": 0.788,
+   "nivel_riesgo": "alto",
+   "alerta": true,
+   "cluster": 1,
+   "perfil": "pocas horas y baja constancia",
+   "nota_final_prevista": 2.97,
+   "letra_prevista": null,
+   "cortes_previstos": {
+    "Seguimiento 3": 3.27
+   },
+   "promedio_actual": 2.83,
+   "evaluado": 0.457,
+   "promedio_necesario_para_aprobar": 3.14,
+   "por_corte": {
+    "Seguimiento 1": {
+     "promedio_actual": 3.51,
+     "evaluado": 0.825,
+     "acumulado": 2.896,
+     "necesario": 0.594,
+     "pendientes": 1
+    },
+    "Seguimiento 2": {
+     "promedio_actual": 2.03,
+     "evaluado": 0.7,
+     "acumulado": 1.421,
+     "necesario": 5.263,
+     "pendientes": 1
+    },
+    "Seguimiento 3": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 3.0,
+     "pendientes": 4
+    }
+   },
+   "recomendaciones": [
+    "En Seguimiento 1 llevas 82% calificado (promedio 3.51): necesitas 0.59 en cada nota pendiente para aprobarlo.",
+    "En Seguimiento 2 ya no alcanzas 3 con lo pendiente; compénsalo en los siguientes.",
+    "Prioriza esta asignatura: necesitas 3.14 en cada nota pendiente para aprobar la asignatura (nota final prevista: 2.97)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "dificultad_asignatura": 1,
+   "trabaja": 0,
+   "asignaturas_reprobadas_previas": 1,
+   "asistencia_pct": 92,
+   "inasistencias": 15,
+   "actividades_completadas_pct": 70,
+   "comprension_tema": 2,
+   "dias_a_proxima_evaluacion": 27,
+   "asignatura": "Algebra Lineal"
+  },
+  "notas": {
+   "Seguimiento 1": {
+    "Lectura previa": 3.13,
+    "Actividades académicas": 4.21
+   },
+   "Seguimiento 2": {
+    "Proyecto de aula": 0.23,
+    "Competencias específicas": [
+     1.32,
+     null
+    ]
+   },
+   "Seguimiento 3": {
+    "Competencias específicas": [
+     1.68,
+     1.39
+    ],
+    "Actividades académicas": 0.02,
+    "Competencias genéricas": 2.93
+   }
+  },
+  "esquema": "Institucional 0-5 (3 seguimientos)",
+  "umbral": 0.7,
+  "crudo": {
+   "prob": 0.6451620716684671,
+   "reg_final_ref": 3.161561768231318,
+   "reg_siguiente_ref": null,
+   "cluster": 0
+  },
+  "salida": {
+   "asignatura": "Algebra Lineal",
+   "esquema": "Institucional 0-5 (3 seguimientos)",
+   "cortes_conocidos": 2,
+   "etapa_modelo": 2,
+   "prob_riesgo": 0.645,
+   "nivel_riesgo": "medio",
+   "alerta": false,
+   "cluster": 0,
+   "perfil": "esfuerzo alto, baja comprensión",
+   "nota_final_prevista": 3.16,
+   "letra_prevista": null,
+   "cortes_previstos": {
+    "Seguimiento 2": 4.96
+   },
+   "promedio_actual": 1.95,
+   "evaluado": 0.617,
+   "promedio_necesario_para_aprobar": 4.69,
+   "por_corte": {
+    "Seguimiento 1": {
+     "promedio_actual": 3.712,
+     "evaluado": 0.65,
+     "acumulado": 2.412,
+     "necesario": 1.679,
+     "pendientes": 1
+    },
+    "Seguimiento 2": {
+     "promedio_actual": 0.632,
+     "evaluado": 0.475,
+     "acumulado": 0.3,
+     "necesario": 5.143,
+     "pendientes": 2
+    },
+    "Seguimiento 3": {
+     "promedio_actual": 1.401,
+     "evaluado": 0.7,
+     "acumulado": 0.981,
+     "necesario": 6.731,
+     "pendientes": 1
+    }
+   },
+   "recomendaciones": [
+    "En Seguimiento 1 llevas 65% calificado (promedio 3.71): necesitas 1.68 en cada nota pendiente para aprobarlo.",
+    "En Seguimiento 2 ya no alcanzas 3 con lo pendiente; compénsalo en los siguientes.",
+    "En Seguimiento 3 ya no alcanzas 3 con lo pendiente; compénsalo en los siguientes."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 4,
+   "dificultad_asignatura": 5,
+   "asignaturas_reprobadas_previas": 5,
+   "horas_estudio_semana": 11.9,
+   "asistencia_pct": 86,
+   "actividades_completadas_pct": 99,
+   "ejercicios_correctos_pct": 10,
+   "horas_sueno": 6.6,
+   "dias_a_proxima_evaluacion": 23,
+   "asignatura": "Algebra Lineal"
+  },
+  "notas": {
+   "Seguimiento 1": 2.84,
+   "Seguimiento 2": {
+    "Proyecto de aula": [
+     3.47,
+     0.16,
+     1.8
+    ],
+    "Competencias específicas": [
+     3.14,
+     3.4
+    ],
+    "Actividades académicas": 0.35
+   },
+   "Seguimiento 3": 0.46
+  },
+  "esquema": "Institucional 0-5 (3 seguimientos)",
+  "umbral": null,
+  "crudo": {
+   "prob": 0.8383487450003234,
+   "reg_final_ref": 2.6652098334087104,
+   "reg_siguiente_ref": null,
+   "cluster": 0
+  },
+  "salida": {
+   "asignatura": "Algebra Lineal",
+   "esquema": "Institucional 0-5 (3 seguimientos)",
+   "cortes_conocidos": 3,
+   "etapa_modelo": 2,
+   "prob_riesgo": 1.0,
+   "nivel_riesgo": "alto",
+   "alerta": true,
+   "cluster": 0,
+   "perfil": "esfuerzo alto, baja comprensión",
+   "nota_final_prevista": 1.58,
+   "letra_prevista": null,
+   "cortes_previstos": {},
+   "promedio_actual": 1.58,
+   "evaluado": 1.0,
+   "promedio_necesario_para_aprobar": null,
+   "por_corte": {
+    "Seguimiento 1": {
+     "promedio_actual": 2.84,
+     "evaluado": 1.0,
+     "acumulado": 2.84,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Seguimiento 2": {
+     "promedio_actual": 1.81,
+     "evaluado": 1.0,
+     "acumulado": 1.81,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Seguimiento 3": {
+     "promedio_actual": 0.46,
+     "evaluado": 1.0,
+     "acumulado": 0.46,
+     "necesario": null,
+     "pendientes": 0
+    }
+   },
+   "recomendaciones": [
+    "Prioriza Algebra Lineal: la nota final ya está definida y no alcanza el aprobado.",
+    "Practica más ejercicios del tema y revisa cada error: aciertas 10 % (la mediana es 54 %).",
+    "Sube tu asistencia: estás en 86 % (mediana 87 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 5,
+   "asignaturas_reprobadas_previas": 6,
+   "horas_estudio_semana": 14.8,
+   "inasistencias": 12,
+   "actividades_completadas_pct": 56,
+   "ejercicios_correctos_pct": 83,
+   "comprension_tema": 2,
+   "horas_sueno": 4.7,
+   "dias_a_proxima_evaluacion": 24,
+   "jornada": "diurna",
+   "asignatura": "Calculo Diferencial"
+  },
+  "notas": {
+   "Midterm": "D"
+  },
+  "esquema": "Letras A-F (40/60)",
+  "umbral": null,
+  "crudo": {
+   "prob": 0.7523386920150128,
+   "reg_final_ref": 2.9515661252367638,
+   "reg_siguiente_ref": 2.8500049772988936,
+   "cluster": 0
+  },
+  "salida": {
+   "asignatura": "Calculo Diferencial",
+   "esquema": "Letras A-F (40/60)",
+   "cortes_conocidos": 1,
+   "etapa_modelo": 1,
+   "prob_riesgo": 0.752,
+   "nivel_riesgo": "alto",
+   "alerta": true,
+   "cluster": 0,
+   "perfil": "esfuerzo alto, baja comprensión",
+   "nota_final_prevista": 1.97,
+   "letra_prevista": "D",
+   "cortes_previstos": {
+    "Final": 2.61
+   },
+   "promedio_actual": 1.0,
+   "evaluado": 0.4,
+   "promedio_necesario_para_aprobar": 2.67,
+   "por_corte": {
+    "Midterm": {
+     "promedio_actual": 1.0,
+     "evaluado": 1.0,
+     "acumulado": 1.0,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Final": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 2.0,
+     "pendientes": 1
+    }
+   },
+   "recomendaciones": [
+    "Prioriza Calculo Diferencial: necesitas 2.67 en cada nota pendiente para aprobar la asignatura (nota final prevista: 1.97).",
+    "Refuerza el tema con tutoría o asesoría del profesor: tu comprensión es 2/5 (mediana 3/5). Ya dedicas muchas horas: cambia el método (ejercicios guiados, explicar en voz alta) más que estudiar más.",
+    "Ponte al día con las actividades: llevas 56 % entregadas (mediana 77 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 8,
+   "dificultad_asignatura": 5,
+   "trabaja": 1,
+   "asignaturas_reprobadas_previas": 0,
+   "asistencia_pct": 59,
+   "ejercicios_correctos_pct": 63,
+   "comprension_tema": 5,
+   "dias_a_proxima_evaluacion": 9,
+   "jornada": "diurna",
+   "asignatura": "Bases de Datos"
+  },
+  "notas": {
+   "Midterm": "B",
+   "Final": "C"
+  },
+  "esquema": "Letras A-F (40/60)",
+  "umbral": 0.5,
+  "crudo": {
+   "prob": 0.22754017025239004,
+   "reg_final_ref": 3.827191068163353,
+   "reg_siguiente_ref": null,
+   "cluster": 2
+  },
+  "salida": {
+   "asignatura": "Bases de Datos",
+   "esquema": "Letras A-F (40/60)",
+   "cortes_conocidos": 2,
+   "etapa_modelo": 2,
+   "prob_riesgo": 0.0,
+   "nivel_riesgo": "bajo",
+   "alerta": false,
+   "cluster": 2,
+   "perfil": "estudio constante y dominio",
+   "nota_final_prevista": 2.4,
+   "letra_prevista": "C",
+   "cortes_previstos": {},
+   "promedio_actual": 2.4,
+   "evaluado": 1.0,
+   "promedio_necesario_para_aprobar": null,
+   "por_corte": {
+    "Midterm": {
+     "promedio_actual": 3.0,
+     "evaluado": 1.0,
+     "acumulado": 3.0,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Final": {
+     "promedio_actual": 2.0,
+     "evaluado": 1.0,
+     "acumulado": 2.0,
+     "necesario": null,
+     "pendientes": 0
+    }
+   },
+   "recomendaciones": [
+    "Sube tu asistencia: estás en 59 % (mediana 87 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 9,
+   "dificultad_asignatura": 1,
+   "trabaja": 0,
+   "asignaturas_reprobadas_previas": 3,
+   "horas_estudio_semana": 3.2,
+   "inasistencias": 12,
+   "actividades_completadas_pct": 38,
+   "ejercicios_correctos_pct": 53,
+   "comprension_tema": 3,
+   "horas_sueno": 7.8,
+   "jornada": "diurna",
+   "asignatura": "Calculo Diferencial"
+  },
+  "notas": {
+   "Corte 1": 1.45,
+   "Corte 2": 1.96,
+   "Corte 3": 2.95
+  },
+  "esquema": "0-5 (3 cortes 30/30/40)",
+  "umbral": 0.5,
+  "crudo": {
+   "prob": 0.8033001801556888,
+   "reg_final_ref": 2.919071500256251,
+   "reg_siguiente_ref": null,
+   "cluster": 1
+  },
+  "salida": {
+   "asignatura": "Calculo Diferencial",
+   "esquema": "0-5 (3 cortes 30/30/40)",
+   "cortes_conocidos": 3,
+   "etapa_modelo": 2,
+   "prob_riesgo": 1.0,
+   "nivel_riesgo": "alto",
+   "alerta": true,
+   "cluster": 1,
+   "perfil": "pocas horas y baja constancia",
+   "nota_final_prevista": 2.2,
+   "letra_prevista": null,
+   "cortes_previstos": {},
+   "promedio_actual": 2.2,
+   "evaluado": 1.0,
+   "promedio_necesario_para_aprobar": null,
+   "por_corte": {
+    "Corte 1": {
+     "promedio_actual": 1.45,
+     "evaluado": 1.0,
+     "acumulado": 1.45,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Corte 2": {
+     "promedio_actual": 1.96,
+     "evaluado": 1.0,
+     "acumulado": 1.96,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Corte 3": {
+     "promedio_actual": 2.95,
+     "evaluado": 1.0,
+     "acumulado": 2.95,
+     "necesario": null,
+     "pendientes": 0
+    }
+   },
+   "recomendaciones": [
+    "Prioriza Calculo Diferencial: la nota final ya está definida y no alcanza el aprobado.",
+    "Ponte al día con las actividades: llevas 38 % entregadas (mediana 77 %).",
+    "Practica más ejercicios del tema y revisa cada error: aciertas 53 % (la mediana es 54 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 1,
+   "dificultad_asignatura": 1,
+   "asignaturas_reprobadas_previas": 1,
+   "horas_estudio_semana": 5.3,
+   "asistencia_pct": 52,
+   "inasistencias": 13,
+   "comprension_tema": 5,
+   "horas_sueno": 7.6,
+   "dias_a_proxima_evaluacion": 24,
+   "jornada": "diurna",
+   "asignatura": "Programacion I"
+  },
+  "notas": {
+   "G1": 18.24,
+   "G2": 3.42,
+   "G3": 5.63
+  },
+  "esquema": "0-20 (3 periodos, UCI)",
+  "umbral": 0.5,
+  "crudo": {
+   "prob": 0.7317265366581909,
+   "reg_final_ref": 2.995311665230643,
+   "reg_siguiente_ref": null,
+   "cluster": 1
+  },
+  "salida": {
+   "asignatura": "Programacion I",
+   "esquema": "0-20 (3 periodos, UCI)",
+   "cortes_conocidos": 3,
+   "etapa_modelo": 2,
+   "prob_riesgo": 1.0,
+   "nivel_riesgo": "alto",
+   "alerta": true,
+   "cluster": 1,
+   "perfil": "pocas horas y baja constancia",
+   "nota_final_prevista": 9.1,
+   "letra_prevista": null,
+   "cortes_previstos": {},
+   "promedio_actual": 9.1,
+   "evaluado": 1.0,
+   "promedio_necesario_para_aprobar": null,
+   "por_corte": {
+    "G1": {
+     "promedio_actual": 18.24,
+     "evaluado": 1.0,
+     "acumulado": 18.24,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "G2": {
+     "promedio_actual": 3.42,
+     "evaluado": 1.0,
+     "acumulado": 3.42,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "G3": {
+     "promedio_actual": 5.63,
+     "evaluado": 1.0,
+     "acumulado": 5.63,
+     "necesario": null,
+     "pendientes": 0
+    }
+   },
+   "recomendaciones": [
+    "Prioriza Programacion I: la nota final ya está definida y no alcanza el aprobado.",
+    "Sube tu asistencia: estás en 52 % (mediana 87 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 5,
+   "dificultad_asignatura": 2,
+   "trabaja": 1,
+   "asignaturas_reprobadas_previas": 5,
+   "horas_estudio_semana": 4.2,
+   "inasistencias": 7,
+   "actividades_completadas_pct": 62,
+   "comprension_tema": 2,
+   "horas_sueno": 5.2,
+   "dias_a_proxima_evaluacion": 18,
+   "jornada": "diurna",
+   "asignatura": "Cálculo integral",
+   "asignatura_modelo": "Calculo Diferencial"
+  },
+  "notas": {
+   "Midterm": "A",
+   "Final": "D"
+  },
+  "esquema": "Letras A-F (40/60)",
+  "umbral": 0.7,
+  "crudo": {
+   "prob": 0.671976458482907,
+   "reg_final_ref": 3.1101490089986057,
+   "reg_siguiente_ref": null,
+   "cluster": 1
+  },
+  "salida": {
+   "asignatura": "Cálculo integral",
+   "esquema": "Letras A-F (40/60)",
+   "cortes_conocidos": 2,
+   "etapa_modelo": 2,
+   "prob_riesgo": 0.0,
+   "nivel_riesgo": "bajo",
+   "alerta": false,
+   "cluster": 1,
+   "perfil": "pocas horas y baja constancia",
+   "nota_final_prevista": 2.2,
+   "letra_prevista": "C",
+   "cortes_previstos": {},
+   "promedio_actual": 2.2,
+   "evaluado": 1.0,
+   "promedio_necesario_para_aprobar": null,
+   "por_corte": {
+    "Midterm": {
+     "promedio_actual": 4.0,
+     "evaluado": 1.0,
+     "acumulado": 4.0,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Final": {
+     "promedio_actual": 1.0,
+     "evaluado": 1.0,
+     "acumulado": 1.0,
+     "necesario": null,
+     "pendientes": 0
+    }
+   },
+   "recomendaciones": [
+    "Refuerza el tema con tutoría o asesoría del profesor: tu comprensión es 2/5 (mediana 3/5).",
+    "Ponte al día con las actividades: llevas 62 % entregadas (mediana 77 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 4,
+   "dificultad_asignatura": 3,
+   "trabaja": 1,
+   "asignaturas_reprobadas_previas": 2,
+   "horas_estudio_semana": 10.1,
+   "asistencia_pct": 95,
+   "actividades_completadas_pct": 51,
+   "ejercicios_correctos_pct": 87,
+   "comprension_tema": 3,
+   "jornada": "diurna",
+   "asignatura": "Materia inventada"
+  },
+  "notas": {
+   "G1": 17.91,
+   "G2": 11.74
+  },
+  "esquema": "0-20 (3 periodos, UCI)",
+  "umbral": 0.7,
+  "crudo": {
+   "prob": 0.11284679734619944,
+   "reg_final_ref": 3.968007328133169,
+   "reg_siguiente_ref": null,
+   "cluster": 2
+  },
+  "salida": {
+   "asignatura": "Materia inventada",
+   "esquema": "0-20 (3 periodos, UCI)",
+   "cortes_conocidos": 2,
+   "etapa_modelo": 2,
+   "prob_riesgo": 0.113,
+   "nivel_riesgo": "bajo",
+   "alerta": false,
+   "cluster": 2,
+   "perfil": "estudio constante y dominio",
+   "nota_final_prevista": 14.84,
+   "letra_prevista": null,
+   "cortes_previstos": {
+    "G3": 14.87
+   },
+   "promedio_actual": 14.82,
+   "evaluado": 0.667,
+   "promedio_necesario_para_aprobar": 0.35,
+   "por_corte": {
+    "G1": {
+     "promedio_actual": 17.91,
+     "evaluado": 1.0,
+     "acumulado": 17.91,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "G2": {
+     "promedio_actual": 11.74,
+     "evaluado": 1.0,
+     "acumulado": 11.74,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "G3": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 10.0,
+     "pendientes": 1
+    }
+   },
+   "recomendaciones": [
+    "Ponte al día con las actividades: llevas 51 % entregadas (mediana 77 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "trabaja": 0,
+   "asignaturas_reprobadas_previas": 1,
+   "horas_estudio_semana": 13.6,
+   "inasistencias": 14,
+   "actividades_completadas_pct": 25,
+   "ejercicios_correctos_pct": 21,
+   "comprension_tema": 1,
+   "horas_sueno": 5.5,
+   "dias_a_proxima_evaluacion": 9,
+   "jornada": "nocturna",
+   "asignatura": "Bases de Datos"
+  },
+  "notas": {
+   "Final": 19.17
+  },
+  "esquema": "0-100 (25/25/50)",
+  "umbral": 0.5,
+  "crudo": {
+   "prob": 0.7930784347375452,
+   "reg_final_ref": 2.7405819810759637,
+   "reg_siguiente_ref": 2.732114595610546,
+   "cluster": 1
+  },
+  "salida": {
+   "asignatura": "Bases de Datos",
+   "esquema": "0-100 (25/25/50)",
+   "cortes_conocidos": 1,
+   "etapa_modelo": 1,
+   "prob_riesgo": 0.793,
+   "nivel_riesgo": "alto",
+   "alerta": true,
+   "cluster": 1,
+   "perfil": "pocas horas y baja constancia",
+   "nota_final_prevista": 54.81,
+   "letra_prevista": null,
+   "cortes_previstos": {
+    "Parcial 1": 54.64,
+    "Parcial 2": 100.0
+   },
+   "promedio_actual": 19.17,
+   "evaluado": 0.5,
+   "promedio_necesario_para_aprobar": 100.83,
+   "por_corte": {
+    "Parcial 1": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 60.0,
+     "pendientes": 1
+    },
+    "Parcial 2": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 60.0,
+     "pendientes": 1
+    },
+    "Final": {
+     "promedio_actual": 19.17,
+     "evaluado": 1.0,
+     "acumulado": 19.17,
+     "necesario": null,
+     "pendientes": 0
+    }
+   },
+   "recomendaciones": [
+    "Prioriza Bases de Datos: ya no es posible aprobar solo con las notas pendientes; habla con el profesor.",
+    "Refuerza el tema con tutoría o asesoría del profesor: tu comprensión es 1/5 (mediana 3/5).",
+    "Practica más ejercicios del tema y revisa cada error: aciertas 21 % (la mediana es 54 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 1,
+   "dificultad_asignatura": 3,
+   "asignaturas_reprobadas_previas": 2,
+   "horas_estudio_semana": 17.7,
+   "asistencia_pct": 55,
+   "inasistencias": 0,
+   "ejercicios_correctos_pct": 44,
+   "comprension_tema": 2,
+   "horas_sueno": 7.4,
+   "dias_a_proxima_evaluacion": 9,
+   "jornada": "nocturna",
+   "asignatura": "Cálculo integral",
+   "asignatura_modelo": "Calculo Diferencial"
+  },
+  "notas": {
+   "Corte 3": 3.41
+  },
+  "esquema": "0-5 (3 cortes 30/30/40)",
+  "umbral": 0.3,
+  "crudo": {
+   "prob": 0.5263533433902507,
+   "reg_final_ref": 3.3971593041814714,
+   "reg_siguiente_ref": 3.3584535822692647,
+   "cluster": 0
+  },
+  "salida": {
+   "asignatura": "Cálculo integral",
+   "esquema": "0-5 (3 cortes 30/30/40)",
+   "cortes_conocidos": 1,
+   "etapa_modelo": 1,
+   "prob_riesgo": 0.526,
+   "nivel_riesgo": "alto",
+   "alerta": true,
+   "cluster": 0,
+   "perfil": "esfuerzo alto, baja comprensión",
+   "nota_final_prevista": 3.4,
+   "letra_prevista": null,
+   "cortes_previstos": {
+    "Corte 1": 3.36,
+    "Corte 2": 3.42
+   },
+   "promedio_actual": 3.41,
+   "evaluado": 0.4,
+   "promedio_necesario_para_aprobar": 2.73,
+   "por_corte": {
+    "Corte 1": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 3.0,
+     "pendientes": 1
+    },
+    "Corte 2": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 3.0,
+     "pendientes": 1
+    },
+    "Corte 3": {
+     "promedio_actual": 3.41,
+     "evaluado": 1.0,
+     "acumulado": 3.41,
+     "necesario": null,
+     "pendientes": 0
+    }
+   },
+   "recomendaciones": [
+    "Prioriza Cálculo integral: necesitas 2.73 en cada nota pendiente para aprobar la asignatura (nota final prevista: 3.40).",
+    "Refuerza el tema con tutoría o asesoría del profesor: tu comprensión es 2/5 (mediana 3/5). Ya dedicas muchas horas: cambia el método (ejercicios guiados, explicar en voz alta) más que estudiar más.",
+    "Practica más ejercicios del tema y revisa cada error: aciertas 44 % (la mediana es 54 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 9,
+   "dificultad_asignatura": 4,
+   "asignaturas_reprobadas_previas": 6,
+   "horas_estudio_semana": 9.3,
+   "asistencia_pct": 96,
+   "inasistencias": 15,
+   "actividades_completadas_pct": 48,
+   "ejercicios_correctos_pct": 90,
+   "comprension_tema": 5,
+   "horas_sueno": 6.0,
+   "dias_a_proxima_evaluacion": 20,
+   "jornada": "diurna",
+   "asignatura": "Calculo Diferencial"
+  },
+  "notas": {
+   "Seguimiento 2": 1.57
+  },
+  "esquema": "Institucional 0-5 (3 seguimientos)",
+  "umbral": null,
+  "crudo": {
+   "prob": 0.45814735109904753,
+   "reg_final_ref": 3.5962259457950494,
+   "reg_siguiente_ref": 3.4957146517987954,
+   "cluster": 2
+  },
+  "salida": {
+   "asignatura": "Calculo Diferencial",
+   "esquema": "Institucional 0-5 (3 seguimientos)",
+   "cortes_conocidos": 1,
+   "etapa_modelo": 1,
+   "prob_riesgo": 0.458,
+   "nivel_riesgo": "medio",
+   "alerta": false,
+   "cluster": 2,
+   "perfil": "estudio constante y dominio",
+   "nota_final_prevista": 3.6,
+   "letra_prevista": null,
+   "cortes_previstos": {
+    "Seguimiento 1": 3.5,
+    "Seguimiento 3": 5.0
+   },
+   "promedio_actual": 1.57,
+   "evaluado": 0.3,
+   "promedio_necesario_para_aprobar": 3.61,
+   "por_corte": {
+    "Seguimiento 1": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 3.0,
+     "pendientes": 3
+    },
+    "Seguimiento 2": {
+     "promedio_actual": 1.57,
+     "evaluado": 1.0,
+     "acumulado": 1.57,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Seguimiento 3": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 3.0,
+     "pendientes": 4
+    }
+   },
+   "recomendaciones": [
+    "Ponte al día con las actividades: llevas 48 % entregadas (mediana 77 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 3,
+   "dificultad_asignatura": 5,
+   "trabaja": 0,
+   "asignaturas_reprobadas_previas": 5,
+   "horas_estudio_semana": 7.5,
+   "asistencia_pct": 50,
+   "inasistencias": 2,
+   "actividades_completadas_pct": 64,
+   "ejercicios_correctos_pct": 20,
+   "comprension_tema": 2,
+   "horas_sueno": 7.8,
+   "dias_a_proxima_evaluacion": 26,
+   "jornada": "diurna"
+  },
+  "notas": {
+   "Corte 2": 2.23
+  },
+  "esquema": "0-5 (3 cortes 30/30/40)",
+  "umbral": 0.7,
+  "crudo": {
+   "prob": 0.9251010266484045,
+   "reg_final_ref": 2.5033844762216098,
+   "reg_siguiente_ref": 2.466021655699081,
+   "cluster": 1
+  },
+  "salida": {
+   "asignatura": null,
+   "esquema": "0-5 (3 cortes 30/30/40)",
+   "cortes_conocidos": 1,
+   "etapa_modelo": 1,
+   "prob_riesgo": 0.925,
+   "nivel_riesgo": "alto",
+   "alerta": true,
+   "cluster": 1,
+   "perfil": "pocas horas y baja constancia",
+   "nota_final_prevista": 2.5,
+   "letra_prevista": null,
+   "cortes_previstos": {
+    "Corte 1": 2.47,
+    "Corte 3": 2.74
+   },
+   "promedio_actual": 2.23,
+   "evaluado": 0.3,
+   "promedio_necesario_para_aprobar": 3.33,
+   "por_corte": {
+    "Corte 1": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 3.0,
+     "pendientes": 1
+    },
+    "Corte 2": {
+     "promedio_actual": 2.23,
+     "evaluado": 1.0,
+     "acumulado": 2.23,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Corte 3": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 3.0,
+     "pendientes": 1
+    }
+   },
+   "recomendaciones": [
+    "Prioriza esta asignatura: necesitas 3.33 en cada nota pendiente para aprobar la asignatura (nota final prevista: 2.50).",
+    "Practica más ejercicios del tema y revisa cada error: aciertas 20 % (la mediana es 54 %).",
+    "Refuerza el tema con tutoría o asesoría del profesor: tu comprensión es 2/5 (mediana 3/5)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 4,
+   "trabaja": 0,
+   "asignaturas_reprobadas_previas": 3,
+   "horas_estudio_semana": 18.4,
+   "asistencia_pct": 87,
+   "inasistencias": 10,
+   "actividades_completadas_pct": 62,
+   "comprension_tema": 3,
+   "horas_sueno": 7.4,
+   "jornada": "diurna",
+   "asignatura": "Calculo Diferencial"
+  },
+  "notas": {
+   "Seguimiento 1": {
+    "Lectura previa": [
+     null,
+     1.26
+    ],
+    "Competencias específicas": [
+     2.48,
+     4.66
+    ],
+    "Actividades académicas": [
+     3.04,
+     1.6,
+     3.91
+    ]
+   }
+  },
+  "esquema": "Institucional 0-5 (3 seguimientos)",
+  "umbral": 0.3,
+  "crudo": {
+   "prob": 0.6438267546094313,
+   "reg_final_ref": 3.2826332715531232,
+   "reg_siguiente_ref": 3.1812751099591243,
+   "cluster": 0
+  },
+  "salida": {
+   "asignatura": "Calculo Diferencial",
+   "esquema": "Institucional 0-5 (3 seguimientos)",
+   "cortes_conocidos": 1,
+   "etapa_modelo": 1,
+   "prob_riesgo": 0.644,
+   "nivel_riesgo": "alto",
+   "alerta": true,
+   "cluster": 0,
+   "perfil": "esfuerzo alto, baja comprensión",
+   "nota_final_prevista": 3.28,
+   "letra_prevista": null,
+   "cortes_previstos": {
+    "Seguimiento 2": 3.18,
+    "Seguimiento 3": 3.67
+   },
+   "promedio_actual": 2.87,
+   "evaluado": 0.255,
+   "promedio_necesario_para_aprobar": 3.05,
+   "por_corte": {
+    "Seguimiento 1": {
+     "promedio_actual": 2.866,
+     "evaluado": 0.85,
+     "acumulado": 2.436,
+     "necesario": 3.76,
+     "pendientes": 1
+    },
+    "Seguimiento 2": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 3.0,
+     "pendientes": 3
+    },
+    "Seguimiento 3": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 3.0,
+     "pendientes": 4
+    }
+   },
+   "recomendaciones": [
+    "En Seguimiento 1 llevas 85% calificado (promedio 2.87): necesitas 3.76 en cada nota pendiente para aprobarlo.",
+    "Prioriza Calculo Diferencial: necesitas 3.05 en cada nota pendiente para aprobar la asignatura (nota final prevista: 3.28).",
+    "Ponte al día con las actividades: llevas 62 % entregadas (mediana 77 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 1,
+   "dificultad_asignatura": 5,
+   "trabaja": 1,
+   "asistencia_pct": 45,
+   "inasistencias": 13,
+   "actividades_completadas_pct": 77,
+   "ejercicios_correctos_pct": 22,
+   "comprension_tema": 5,
+   "dias_a_proxima_evaluacion": 18,
+   "asignatura": "Bases de Datos"
+  },
+  "notas": {
+   "Corte 1": 1.47
+  },
+  "esquema": "0-5 (3 cortes 30/30/40)",
+  "umbral": 0.5,
+  "crudo": {
+   "prob": 0.6356950725484264,
+   "reg_final_ref": 3.115706798328263,
+   "reg_siguiente_ref": 3.1572448473728896,
+   "cluster": 1
+  },
+  "salida": {
+   "asignatura": "Bases de Datos",
+   "esquema": "0-5 (3 cortes 30/30/40)",
+   "cortes_conocidos": 1,
+   "etapa_modelo": 1,
+   "prob_riesgo": 0.636,
+   "nivel_riesgo": "alto",
+   "alerta": true,
+   "cluster": 1,
+   "perfil": "pocas horas y baja constancia",
+   "nota_final_prevista": 3.12,
+   "letra_prevista": null,
+   "cortes_previstos": {
+    "Corte 2": 3.16,
+    "Corte 3": 4.32
+   },
+   "promedio_actual": 1.47,
+   "evaluado": 0.3,
+   "promedio_necesario_para_aprobar": 3.66,
+   "por_corte": {
+    "Corte 1": {
+     "promedio_actual": 1.47,
+     "evaluado": 1.0,
+     "acumulado": 1.47,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Corte 2": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 3.0,
+     "pendientes": 1
+    },
+    "Corte 3": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 3.0,
+     "pendientes": 1
+    }
+   },
+   "recomendaciones": [
+    "Prioriza Bases de Datos: necesitas 3.66 en cada nota pendiente para aprobar la asignatura (nota final prevista: 3.12).",
+    "Practica más ejercicios del tema y revisa cada error: aciertas 22 % (la mediana es 54 %).",
+    "Sube tu asistencia: estás en 45 % (mediana 87 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 8,
+   "dificultad_asignatura": 2,
+   "trabaja": 1,
+   "horas_estudio_semana": 6.5,
+   "asistencia_pct": 55,
+   "inasistencias": 7,
+   "actividades_completadas_pct": 32,
+   "ejercicios_correctos_pct": 9,
+   "comprension_tema": 4,
+   "dias_a_proxima_evaluacion": 15,
+   "asignatura": "Calculo Diferencial"
+  },
+  "notas": {
+   "Midterm": "B"
+  },
+  "esquema": "Letras A-F (40/60)",
+  "umbral": 0.3,
+  "crudo": {
+   "prob": 0.534560623594886,
+   "reg_final_ref": 3.408573443421555,
+   "reg_siguiente_ref": 3.4204931492608495,
+   "cluster": 1
+  },
+  "salida": {
+   "asignatura": "Calculo Diferencial",
+   "esquema": "Letras A-F (40/60)",
+   "cortes_conocidos": 1,
+   "etapa_modelo": 1,
+   "prob_riesgo": 0.535,
+   "nivel_riesgo": "alto",
+   "alerta": true,
+   "cluster": 1,
+   "perfil": "pocas horas y baja constancia",
+   "nota_final_prevista": 2.41,
+   "letra_prevista": "C",
+   "cortes_previstos": {
+    "Final": 2.01
+   },
+   "promedio_actual": 3.0,
+   "evaluado": 0.4,
+   "promedio_necesario_para_aprobar": 1.33,
+   "por_corte": {
+    "Midterm": {
+     "promedio_actual": 3.0,
+     "evaluado": 1.0,
+     "acumulado": 3.0,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Final": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 2.0,
+     "pendientes": 1
+    }
+   },
+   "recomendaciones": [
+    "Prioriza Calculo Diferencial: necesitas 1.33 en cada nota pendiente para aprobar la asignatura (nota final prevista: 2.41).",
+    "Practica más ejercicios del tema y revisa cada error: aciertas 9 % (la mediana es 54 %).",
+    "Ponte al día con las actividades: llevas 32 % entregadas (mediana 77 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "dificultad_asignatura": 1,
+   "trabaja": 0,
+   "asignaturas_reprobadas_previas": 2,
+   "horas_estudio_semana": 13.3,
+   "asistencia_pct": 80,
+   "inasistencias": 11,
+   "actividades_completadas_pct": 67,
+   "ejercicios_correctos_pct": 10,
+   "comprension_tema": 3,
+   "horas_sueno": 7.7,
+   "asignatura": "Cálculo integral",
+   "asignatura_modelo": "Calculo Diferencial"
+  },
+  "notas": {
+   "Parcial 1": 62.1
+  },
+  "esquema": "0-100 (25/25/50)",
+  "umbral": 0.7,
+  "crudo": {
+   "prob": 0.5605400069530942,
+   "reg_final_ref": 3.3147289658325367,
+   "reg_siguiente_ref": 3.29314763019745,
+   "cluster": 0
+  },
+  "salida": {
+   "asignatura": "Cálculo integral",
+   "esquema": "0-100 (25/25/50)",
+   "cortes_conocidos": 1,
+   "etapa_modelo": 1,
+   "prob_riesgo": 0.561,
+   "nivel_riesgo": "medio",
+   "alerta": false,
+   "cluster": 0,
+   "perfil": "esfuerzo alto, baja comprensión",
+   "nota_final_prevista": 66.29,
+   "letra_prevista": null,
+   "cortes_previstos": {
+    "Parcial 2": 65.86,
+    "Final": 68.61
+   },
+   "promedio_actual": 62.1,
+   "evaluado": 0.25,
+   "promedio_necesario_para_aprobar": 59.3,
+   "por_corte": {
+    "Parcial 1": {
+     "promedio_actual": 62.1,
+     "evaluado": 1.0,
+     "acumulado": 62.1,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Parcial 2": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 60.0,
+     "pendientes": 1
+    },
+    "Final": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 60.0,
+     "pendientes": 1
+    }
+   },
+   "recomendaciones": [
+    "Practica más ejercicios del tema y revisa cada error: aciertas 10 % (la mediana es 54 %).",
+    "Ponte al día con las actividades: llevas 67 % entregadas (mediana 77 %).",
+    "Sube tu asistencia: estás en 80 % (mediana 87 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 7,
+   "dificultad_asignatura": 4,
+   "trabaja": 0,
+   "asignaturas_reprobadas_previas": 0,
+   "horas_estudio_semana": 8.0,
+   "asistencia_pct": 58,
+   "inasistencias": 13,
+   "ejercicios_correctos_pct": 77,
+   "horas_sueno": 4.1,
+   "dias_a_proxima_evaluacion": 26,
+   "jornada": "diurna",
+   "asignatura": "Materia inventada"
+  },
+  "notas": {
+   "Parcial 1": 20.37,
+   "Final": 42.38
+  },
+  "esquema": "0-100 (25/25/50)",
+  "umbral": null,
+  "crudo": {
+   "prob": 0.6972104132558199,
+   "reg_final_ref": 3.0242082818105462,
+   "reg_siguiente_ref": null,
+   "cluster": 1
+  },
+  "salida": {
+   "asignatura": "Materia inventada",
+   "esquema": "0-100 (25/25/50)",
+   "cortes_conocidos": 2,
+   "etapa_modelo": 2,
+   "prob_riesgo": 0.697,
+   "nivel_riesgo": "alto",
+   "alerta": true,
+   "cluster": 1,
+   "perfil": "pocas horas y baja constancia",
+   "nota_final_prevista": 60.48,
+   "letra_prevista": null,
+   "cortes_previstos": {
+    "Parcial 2": 100.0
+   },
+   "promedio_actual": 35.04,
+   "evaluado": 0.75,
+   "promedio_necesario_para_aprobar": 134.87,
+   "por_corte": {
+    "Parcial 1": {
+     "promedio_actual": 20.37,
+     "evaluado": 1.0,
+     "acumulado": 20.37,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Parcial 2": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 60.0,
+     "pendientes": 1
+    },
+    "Final": {
+     "promedio_actual": 42.38,
+     "evaluado": 1.0,
+     "acumulado": 42.38,
+     "necesario": null,
+     "pendientes": 0
+    }
+   },
+   "recomendaciones": [
+    "Prioriza Materia inventada: ya no es posible aprobar solo con las notas pendientes; habla con el profesor.",
+    "Sube tu asistencia: estás en 58 % (mediana 87 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 6,
+   "dificultad_asignatura": 2,
+   "trabaja": 0,
+   "asignaturas_reprobadas_previas": 5,
+   "asistencia_pct": 76,
+   "inasistencias": 11,
+   "actividades_completadas_pct": 41,
+   "ejercicios_correctos_pct": 41,
+   "comprension_tema": 2,
+   "dias_a_proxima_evaluacion": 16,
+   "jornada": "diurna",
+   "asignatura": "Programacion I"
+  },
+  "notas": {
+   "G2": 19.51,
+   "G3": 1.07
+  },
+  "esquema": "0-20 (3 periodos, UCI)",
+  "umbral": 0.7,
+  "crudo": {
+   "prob": 0.8384246039127015,
+   "reg_final_ref": 2.7649912106007464,
+   "reg_siguiente_ref": null,
+   "cluster": 1
+  },
+  "salida": {
+   "asignatura": "Programacion I",
+   "esquema": "0-20 (3 periodos, UCI)",
+   "cortes_conocidos": 2,
+   "etapa_modelo": 2,
+   "prob_riesgo": 0.838,
+   "nivel_riesgo": "alto",
+   "alerta": true,
+   "cluster": 1,
+   "perfil": "pocas horas y baja constancia",
+   "nota_final_prevista": 9.22,
+   "letra_prevista": null,
+   "cortes_previstos": {
+    "G1": 7.07
+   },
+   "promedio_actual": 10.29,
+   "evaluado": 0.667,
+   "promedio_necesario_para_aprobar": 9.42,
+   "por_corte": {
+    "G1": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 10.0,
+     "pendientes": 1
+    },
+    "G2": {
+     "promedio_actual": 19.51,
+     "evaluado": 1.0,
+     "acumulado": 19.51,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "G3": {
+     "promedio_actual": 1.07,
+     "evaluado": 1.0,
+     "acumulado": 1.07,
+     "necesario": null,
+     "pendientes": 0
+    }
+   },
+   "recomendaciones": [
+    "Prioriza Programacion I: necesitas 9.42 en cada nota pendiente para aprobar la asignatura (nota final prevista: 9.22).",
+    "Refuerza el tema con tutoría o asesoría del profesor: tu comprensión es 2/5 (mediana 3/5).",
+    "Practica más ejercicios del tema y revisa cada error: aciertas 41 % (la mediana es 54 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "dificultad_asignatura": 2,
+   "trabaja": 0,
+   "asignaturas_reprobadas_previas": 4,
+   "inasistencias": 6,
+   "actividades_completadas_pct": 86,
+   "ejercicios_correctos_pct": 50,
+   "comprension_tema": 2,
+   "jornada": "diurna",
+   "asignatura": "Cálculo integral",
+   "asignatura_modelo": "Calculo Diferencial"
+  },
+  "notas": {
+   "Seguimiento 1": {
+    "Lectura previa": [
+     1.54,
+     1.95
+    ],
+    "Competencias específicas": [
+     0.12,
+     2.45,
+     3.82
+    ]
+   },
+   "Seguimiento 2": {
+    "Proyecto de aula": 1.79,
+    "Competencias específicas": [
+     3.29,
+     0.65
+    ]
+   }
+  },
+  "esquema": "Institucional 0-5 (3 seguimientos)",
+  "umbral": null,
+  "crudo": {
+   "prob": 0.8726076495390929,
+   "reg_final_ref": 2.767745199988898,
+   "reg_siguiente_ref": null,
+   "cluster": 0
+  },
+  "salida": {
+   "asignatura": "Cálculo integral",
+   "esquema": "Institucional 0-5 (3 seguimientos)",
+   "cortes_conocidos": 2,
+   "etapa_modelo": 2,
+   "prob_riesgo": 0.873,
+   "nivel_riesgo": "alto",
+   "alerta": true,
+   "cluster": 0,
+   "perfil": "esfuerzo alto, baja comprensión",
+   "nota_final_prevista": 2.77,
+   "letra_prevista": null,
+   "cortes_previstos": {
+    "Seguimiento 3": 4.04
+   },
+   "promedio_actual": 1.92,
+   "evaluado": 0.39,
+   "promedio_necesario_para_aprobar": 3.69,
+   "por_corte": {
+    "Seguimiento 1": {
+     "promedio_actual": 1.952,
+     "evaluado": 0.65,
+     "acumulado": 1.269,
+     "necesario": 4.946,
+     "pendientes": 1
+    },
+    "Seguimiento 2": {
+     "promedio_actual": 1.887,
+     "evaluado": 0.65,
+     "acumulado": 1.226,
+     "necesario": 5.067,
+     "pendientes": 1
+    },
+    "Seguimiento 3": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 3.0,
+     "pendientes": 4
+    }
+   },
+   "recomendaciones": [
+    "En Seguimiento 1 llevas 65% calificado (promedio 1.95): necesitas 4.95 en cada nota pendiente para aprobarlo.",
+    "En Seguimiento 2 ya no alcanzas 3 con lo pendiente; compénsalo en los siguientes.",
+    "Prioriza Cálculo integral: necesitas 3.69 en cada nota pendiente para aprobar la asignatura (nota final prevista: 2.77)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 7,
+   "dificultad_asignatura": 2,
+   "trabaja": 0,
+   "horas_estudio_semana": 16.3,
+   "asistencia_pct": 96,
+   "inasistencias": 5,
+   "actividades_completadas_pct": 48,
+   "ejercicios_correctos_pct": 49,
+   "comprension_tema": 3,
+   "horas_sueno": 8.5,
+   "dias_a_proxima_evaluacion": 27,
+   "jornada": "nocturna"
+  },
+  "notas": {
+   "Seguimiento 3": {
+    "Proyecto de aula": 3.18,
+    "Competencias específicas": [
+     null,
+     3.92
+    ],
+    "Actividades académicas": [
+     4.29,
+     null,
+     2.61
+    ],
+    "Competencias genéricas": 2.68
+   }
+  },
+  "esquema": "Institucional 0-5 (3 seguimientos)",
+  "umbral": 0.7,
+  "crudo": {
+   "prob": 0.33701667761234605,
+   "reg_final_ref": 3.708246694434932,
+   "reg_siguiente_ref": 3.6835962829365956,
+   "cluster": 0
+  },
+  "salida": {
+   "asignatura": null,
+   "esquema": "Institucional 0-5 (3 seguimientos)",
+   "cortes_conocidos": 1,
+   "etapa_modelo": 1,
+   "prob_riesgo": 0.337,
+   "nivel_riesgo": "bajo",
+   "alerta": false,
+   "cluster": 0,
+   "perfil": "esfuerzo alto, baja comprensión",
+   "nota_final_prevista": 3.71,
+   "letra_prevista": null,
+   "cortes_previstos": {
+    "Seguimiento 1": 3.68,
+    "Seguimiento 2": 4.28
+   },
+   "promedio_actual": 3.3,
+   "evaluado": 0.303,
+   "promedio_necesario_para_aprobar": 2.87,
+   "por_corte": {
+    "Seguimiento 1": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 3.0,
+     "pendientes": 3
+    },
+    "Seguimiento 2": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 3.0,
+     "pendientes": 3
+    },
+    "Seguimiento 3": {
+     "promedio_actual": 3.299,
+     "evaluado": 0.758,
+     "acumulado": 2.502,
+     "necesario": 2.061,
+     "pendientes": 2
+    }
+   },
+   "recomendaciones": [
+    "En Seguimiento 3 llevas 76% calificado (promedio 3.30): necesitas 2.06 en cada nota pendiente para aprobarlo.",
+    "Ponte al día con las actividades: llevas 48 % entregadas (mediana 77 %).",
+    "Practica más ejercicios del tema y revisa cada error: aciertas 49 % (la mediana es 54 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 5,
+   "dificultad_asignatura": 3,
+   "trabaja": 1,
+   "asignaturas_reprobadas_previas": 0,
+   "horas_estudio_semana": 3.5,
+   "asistencia_pct": 43,
+   "inasistencias": 8,
+   "actividades_completadas_pct": 94,
+   "horas_sueno": 7.7,
+   "dias_a_proxima_evaluacion": 10,
+   "jornada": "nocturna",
+   "asignatura": "Materia inventada"
+  },
+  "notas": {
+   "Midterm": "A"
+  },
+  "esquema": "Letras A-F (40/60)",
+  "umbral": 0.3,
+  "crudo": {
+   "prob": 0.2775221367793981,
+   "reg_final_ref": 3.7465924304104496,
+   "reg_siguiente_ref": 3.8023487928181043,
+   "cluster": 1
+  },
+  "salida": {
+   "asignatura": "Materia inventada",
+   "esquema": "Letras A-F (40/60)",
+   "cortes_conocidos": 1,
+   "etapa_modelo": 1,
+   "prob_riesgo": 0.278,
+   "nivel_riesgo": "medio",
+   "alerta": false,
+   "cluster": 1,
+   "perfil": "pocas horas y baja constancia",
+   "nota_final_prevista": 2.75,
+   "letra_prevista": "C",
+   "cortes_previstos": {
+    "Final": 1.91
+   },
+   "promedio_actual": 4.0,
+   "evaluado": 0.4,
+   "promedio_necesario_para_aprobar": 0.67,
+   "por_corte": {
+    "Midterm": {
+     "promedio_actual": 4.0,
+     "evaluado": 1.0,
+     "acumulado": 4.0,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Final": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 2.0,
+     "pendientes": 1
+    }
+   },
+   "recomendaciones": [
+    "Sube tu asistencia: estás en 43 % (mediana 87 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 1,
+   "dificultad_asignatura": 5,
+   "trabaja": 0,
+   "asignaturas_reprobadas_previas": 4,
+   "horas_estudio_semana": 11.7,
+   "asistencia_pct": 53,
+   "inasistencias": 15,
+   "actividades_completadas_pct": 21,
+   "comprension_tema": 2,
+   "horas_sueno": 4.3,
+   "dias_a_proxima_evaluacion": 22,
+   "jornada": "nocturna",
+   "asignatura": "Programacion I"
+  },
+  "notas": {
+   "Parcial 1": 5.61,
+   "Parcial 2": 89.27,
+   "Final": 57.85
+  },
+  "esquema": "0-100 (25/25/50)",
+  "umbral": 0.7,
+  "crudo": {
+   "prob": 0.8990101187382402,
+   "reg_final_ref": 2.748456835335234,
+   "reg_siguiente_ref": null,
+   "cluster": 1
+  },
+  "salida": {
+   "asignatura": "Programacion I",
+   "esquema": "0-100 (25/25/50)",
+   "cortes_conocidos": 3,
+   "etapa_modelo": 2,
+   "prob_riesgo": 1.0,
+   "nivel_riesgo": "alto",
+   "alerta": true,
+   "cluster": 1,
+   "perfil": "pocas horas y baja constancia",
+   "nota_final_prevista": 52.65,
+   "letra_prevista": null,
+   "cortes_previstos": {},
+   "promedio_actual": 52.65,
+   "evaluado": 1.0,
+   "promedio_necesario_para_aprobar": null,
+   "por_corte": {
+    "Parcial 1": {
+     "promedio_actual": 5.61,
+     "evaluado": 1.0,
+     "acumulado": 5.61,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Parcial 2": {
+     "promedio_actual": 89.27,
+     "evaluado": 1.0,
+     "acumulado": 89.27,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Final": {
+     "promedio_actual": 57.85,
+     "evaluado": 1.0,
+     "acumulado": 57.85,
+     "necesario": null,
+     "pendientes": 0
+    }
+   },
+   "recomendaciones": [
+    "Prioriza Programacion I: la nota final ya está definida y no alcanza el aprobado.",
+    "Refuerza el tema con tutoría o asesoría del profesor: tu comprensión es 2/5 (mediana 3/5).",
+    "Ponte al día con las actividades: llevas 21 % entregadas (mediana 77 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 1,
+   "dificultad_asignatura": 5,
+   "trabaja": 0,
+   "asignaturas_reprobadas_previas": 0,
+   "asistencia_pct": 79,
+   "inasistencias": 6,
+   "actividades_completadas_pct": 45,
+   "ejercicios_correctos_pct": 87,
+   "comprension_tema": 4,
+   "dias_a_proxima_evaluacion": 10,
+   "jornada": "diurna"
+  },
+  "notas": {
+   "Corte 1": 0.03,
+   "Corte 2": 3.73,
+   "Corte 3": 3.71
+  },
+  "esquema": "0-5 (3 cortes 30/30/40)",
+  "umbral": 0.7,
+  "crudo": {
+   "prob": 0.35789179382339054,
+   "reg_final_ref": 3.687124246919622,
+   "reg_siguiente_ref": null,
+   "cluster": 2
+  },
+  "salida": {
+   "asignatura": null,
+   "esquema": "0-5 (3 cortes 30/30/40)",
+   "cortes_conocidos": 3,
+   "etapa_modelo": 2,
+   "prob_riesgo": 1.0,
+   "nivel_riesgo": "alto",
+   "alerta": true,
+   "cluster": 2,
+   "perfil": "estudio constante y dominio",
+   "nota_final_prevista": 2.61,
+   "letra_prevista": null,
+   "cortes_previstos": {},
+   "promedio_actual": 2.61,
+   "evaluado": 1.0,
+   "promedio_necesario_para_aprobar": null,
+   "por_corte": {
+    "Corte 1": {
+     "promedio_actual": 0.03,
+     "evaluado": 1.0,
+     "acumulado": 0.03,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Corte 2": {
+     "promedio_actual": 3.73,
+     "evaluado": 1.0,
+     "acumulado": 3.73,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Corte 3": {
+     "promedio_actual": 3.71,
+     "evaluado": 1.0,
+     "acumulado": 3.71,
+     "necesario": null,
+     "pendientes": 0
+    }
+   },
+   "recomendaciones": [
+    "Prioriza esta asignatura: la nota final ya está definida y no alcanza el aprobado.",
+    "Ponte al día con las actividades: llevas 45 % entregadas (mediana 77 %).",
+    "Sube tu asistencia: estás en 79 % (mediana 87 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 2,
+   "dificultad_asignatura": 1,
+   "trabaja": 1,
+   "asignaturas_reprobadas_previas": 2,
+   "horas_estudio_semana": 13.6,
+   "asistencia_pct": 98,
+   "inasistencias": 8,
+   "actividades_completadas_pct": 47,
+   "ejercicios_correctos_pct": 69,
+   "comprension_tema": 3,
+   "jornada": "diurna",
+   "asignatura": "Cálculo integral",
+   "asignatura_modelo": "Calculo Diferencial"
+  },
+  "notas": {
+   "Corte 1": 3.01,
+   "Corte 2": 4.26,
+   "Corte 3": 4.91
+  },
+  "esquema": "0-5 (3 cortes 30/30/40)",
+  "umbral": 0.7,
+  "crudo": {
+   "prob": 0.1562432419343157,
+   "reg_final_ref": 3.9427501625758645,
+   "reg_siguiente_ref": null,
+   "cluster": 0
+  },
+  "salida": {
+   "asignatura": "Cálculo integral",
+   "esquema": "0-5 (3 cortes 30/30/40)",
+   "cortes_conocidos": 3,
+   "etapa_modelo": 2,
+   "prob_riesgo": 0.0,
+   "nivel_riesgo": "bajo",
+   "alerta": false,
+   "cluster": 0,
+   "perfil": "esfuerzo alto, baja comprensión",
+   "nota_final_prevista": 4.14,
+   "letra_prevista": null,
+   "cortes_previstos": {},
+   "promedio_actual": 4.14,
+   "evaluado": 1.0,
+   "promedio_necesario_para_aprobar": null,
+   "por_corte": {
+    "Corte 1": {
+     "promedio_actual": 3.01,
+     "evaluado": 1.0,
+     "acumulado": 3.01,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Corte 2": {
+     "promedio_actual": 4.26,
+     "evaluado": 1.0,
+     "acumulado": 4.26,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Corte 3": {
+     "promedio_actual": 4.91,
+     "evaluado": 1.0,
+     "acumulado": 4.91,
+     "necesario": null,
+     "pendientes": 0
+    }
+   },
+   "recomendaciones": [
+    "Ponte al día con las actividades: llevas 47 % entregadas (mediana 77 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "dificultad_asignatura": 1,
+   "trabaja": 0,
+   "asignaturas_reprobadas_previas": 2,
+   "horas_estudio_semana": 7.8,
+   "asistencia_pct": 76,
+   "actividades_completadas_pct": 23,
+   "ejercicios_correctos_pct": 84,
+   "horas_sueno": 4.7,
+   "dias_a_proxima_evaluacion": 2,
+   "jornada": "diurna",
+   "asignatura": "Bases de Datos"
+  },
+  "notas": {
+   "G1": 1.32,
+   "G2": 7.27,
+   "G3": 16.39
+  },
+  "esquema": "0-20 (3 periodos, UCI)",
+  "umbral": null,
+  "crudo": {
+   "prob": 0.4997679655397284,
+   "reg_final_ref": 3.359210931341248,
+   "reg_siguiente_ref": null,
+   "cluster": 1
+  },
+  "salida": {
+   "asignatura": "Bases de Datos",
+   "esquema": "0-20 (3 periodos, UCI)",
+   "cortes_conocidos": 3,
+   "etapa_modelo": 2,
+   "prob_riesgo": 1.0,
+   "nivel_riesgo": "alto",
+   "alerta": true,
+   "cluster": 1,
+   "perfil": "pocas horas y baja constancia",
+   "nota_final_prevista": 8.33,
+   "letra_prevista": null,
+   "cortes_previstos": {},
+   "promedio_actual": 8.33,
+   "evaluado": 1.0,
+   "promedio_necesario_para_aprobar": null,
+   "por_corte": {
+    "G1": {
+     "promedio_actual": 1.32,
+     "evaluado": 1.0,
+     "acumulado": 1.32,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "G2": {
+     "promedio_actual": 7.27,
+     "evaluado": 1.0,
+     "acumulado": 7.27,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "G3": {
+     "promedio_actual": 16.39,
+     "evaluado": 1.0,
+     "acumulado": 16.39,
+     "necesario": null,
+     "pendientes": 0
+    }
+   },
+   "recomendaciones": [
+    "Prioriza Bases de Datos: la nota final ya está definida y no alcanza el aprobado.",
+    "Ponte al día con las actividades: llevas 23 % entregadas (mediana 77 %).",
+    "Sube tu asistencia: estás en 76 % (mediana 87 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "dificultad_asignatura": 2,
+   "trabaja": 0,
+   "asignaturas_reprobadas_previas": 6,
+   "asistencia_pct": 45,
+   "actividades_completadas_pct": 56,
+   "ejercicios_correctos_pct": 21,
+   "comprension_tema": 2,
+   "horas_sueno": 5.7,
+   "dias_a_proxima_evaluacion": 12,
+   "jornada": "nocturna",
+   "asignatura": "Calculo Diferencial"
+  },
+  "notas": {
+   "Midterm": "C",
+   "Final": "F"
+  },
+  "esquema": "Letras A-F (40/60)",
+  "umbral": 0.7,
+  "crudo": {
+   "prob": 0.9381107053097159,
+   "reg_final_ref": 2.4070795222829924,
+   "reg_siguiente_ref": null,
+   "cluster": 1
+  },
+  "salida": {
+   "asignatura": "Calculo Diferencial",
+   "esquema": "Letras A-F (40/60)",
+   "cortes_conocidos": 2,
+   "etapa_modelo": 2,
+   "prob_riesgo": 1.0,
+   "nivel_riesgo": "alto",
+   "alerta": true,
+   "cluster": 1,
+   "perfil": "pocas horas y baja constancia",
+   "nota_final_prevista": 0.8,
+   "letra_prevista": "F",
+   "cortes_previstos": {},
+   "promedio_actual": 0.8,
+   "evaluado": 1.0,
+   "promedio_necesario_para_aprobar": null,
+   "por_corte": {
+    "Midterm": {
+     "promedio_actual": 2.0,
+     "evaluado": 1.0,
+     "acumulado": 2.0,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Final": {
+     "promedio_actual": 0.0,
+     "evaluado": 1.0,
+     "acumulado": 0.0,
+     "necesario": null,
+     "pendientes": 0
+    }
+   },
+   "recomendaciones": [
+    "Prioriza Calculo Diferencial: la nota final ya está definida y no alcanza el aprobado.",
+    "Practica más ejercicios del tema y revisa cada error: aciertas 21 % (la mediana es 54 %).",
+    "Refuerza el tema con tutoría o asesoría del profesor: tu comprensión es 2/5 (mediana 3/5)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 1,
+   "dificultad_asignatura": 1,
+   "trabaja": 0,
+   "asignaturas_reprobadas_previas": 5,
+   "horas_estudio_semana": 11.3,
+   "asistencia_pct": 92,
+   "inasistencias": 9,
+   "actividades_completadas_pct": 20,
+   "ejercicios_correctos_pct": 41,
+   "comprension_tema": 1,
+   "horas_sueno": 6.5,
+   "dias_a_proxima_evaluacion": 26
+  },
+  "notas": {
+   "Parcial 1": 9.57,
+   "Parcial 2": 5.78
+  },
+  "esquema": "0-10 (3 parciales iguales)",
+  "umbral": 0.3,
+  "crudo": {
+   "prob": 0.5565314627993013,
+   "reg_final_ref": 3.2347047560051956,
+   "reg_siguiente_ref": null,
+   "cluster": 1
+  },
+  "salida": {
+   "asignatura": null,
+   "esquema": "0-10 (3 parciales iguales)",
+   "cortes_conocidos": 2,
+   "etapa_modelo": 2,
+   "prob_riesgo": 0.557,
+   "nivel_riesgo": "alto",
+   "alerta": true,
+   "cluster": 1,
+   "perfil": "pocas horas y baja constancia",
+   "nota_final_prevista": 6.47,
+   "letra_prevista": null,
+   "cortes_previstos": {
+    "Parcial 3": 4.06
+   },
+   "promedio_actual": 7.68,
+   "evaluado": 0.667,
+   "promedio_necesario_para_aprobar": 2.65,
+   "por_corte": {
+    "Parcial 1": {
+     "promedio_actual": 9.57,
+     "evaluado": 1.0,
+     "acumulado": 9.57,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Parcial 2": {
+     "promedio_actual": 5.78,
+     "evaluado": 1.0,
+     "acumulado": 5.78,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Parcial 3": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 6.0,
+     "pendientes": 1
+    }
+   },
+   "recomendaciones": [
+    "Prioriza esta asignatura: necesitas 2.65 en cada nota pendiente para aprobar la asignatura (nota final prevista: 6.47).",
+    "Refuerza el tema con tutoría o asesoría del profesor: tu comprensión es 1/5 (mediana 3/5).",
+    "Ponte al día con las actividades: llevas 20 % entregadas (mediana 77 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 3,
+   "dificultad_asignatura": 1,
+   "trabaja": 0,
+   "asignaturas_reprobadas_previas": 2,
+   "horas_estudio_semana": 18.6,
+   "inasistencias": 13,
+   "ejercicios_correctos_pct": 31,
+   "comprension_tema": 4,
+   "dias_a_proxima_evaluacion": 13,
+   "asignatura": "Ingles"
+  },
+  "notas": {
+   "Midterm": "B",
+   "Final": "F"
+  },
+  "esquema": "Letras A-F (40/60)",
+  "umbral": null,
+  "crudo": {
+   "prob": 0.6448853789270761,
+   "reg_final_ref": 3.0749386908661607,
+   "reg_siguiente_ref": null,
+   "cluster": 0
+  },
+  "salida": {
+   "asignatura": "Ingles",
+   "esquema": "Letras A-F (40/60)",
+   "cortes_conocidos": 2,
+   "etapa_modelo": 2,
+   "prob_riesgo": 1.0,
+   "nivel_riesgo": "alto",
+   "alerta": true,
+   "cluster": 0,
+   "perfil": "esfuerzo alto, baja comprensión",
+   "nota_final_prevista": 1.2,
+   "letra_prevista": "D",
+   "cortes_previstos": {},
+   "promedio_actual": 1.2,
+   "evaluado": 1.0,
+   "promedio_necesario_para_aprobar": null,
+   "por_corte": {
+    "Midterm": {
+     "promedio_actual": 3.0,
+     "evaluado": 1.0,
+     "acumulado": 3.0,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Final": {
+     "promedio_actual": 0.0,
+     "evaluado": 1.0,
+     "acumulado": 0.0,
+     "necesario": null,
+     "pendientes": 0
+    }
+   },
+   "recomendaciones": [
+    "Prioriza Ingles: la nota final ya está definida y no alcanza el aprobado.",
+    "Practica más ejercicios del tema y revisa cada error: aciertas 31 % (la mediana es 54 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 9,
+   "dificultad_asignatura": 4,
+   "trabaja": 1,
+   "asignaturas_reprobadas_previas": 3,
+   "horas_estudio_semana": 5.1,
+   "asistencia_pct": 61,
+   "inasistencias": 7,
+   "actividades_completadas_pct": 54,
+   "ejercicios_correctos_pct": 95,
+   "horas_sueno": 7.6,
+   "jornada": "nocturna",
+   "asignatura": "Algebra Lineal"
+  },
+  "notas": {
+   "Parcial 2": 2.59,
+   "Parcial 3": 9.95
+  },
+  "esquema": "0-10 (3 parciales iguales)",
+  "umbral": 0.3,
+  "crudo": {
+   "prob": 0.5147011160798953,
+   "reg_final_ref": 3.3926617572340456,
+   "reg_siguiente_ref": null,
+   "cluster": 1
+  },
+  "salida": {
+   "asignatura": "Algebra Lineal",
+   "esquema": "0-10 (3 parciales iguales)",
+   "cortes_conocidos": 2,
+   "etapa_modelo": 2,
+   "prob_riesgo": 0.515,
+   "nivel_riesgo": "alto",
+   "alerta": true,
+   "cluster": 1,
+   "perfil": "pocas horas y baja constancia",
+   "nota_final_prevista": 6.79,
+   "letra_prevista": null,
+   "cortes_previstos": {
+    "Parcial 1": 7.82
+   },
+   "promedio_actual": 6.27,
+   "evaluado": 0.667,
+   "promedio_necesario_para_aprobar": 5.46,
+   "por_corte": {
+    "Parcial 1": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 6.0,
+     "pendientes": 1
+    },
+    "Parcial 2": {
+     "promedio_actual": 2.59,
+     "evaluado": 1.0,
+     "acumulado": 2.59,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Parcial 3": {
+     "promedio_actual": 9.95,
+     "evaluado": 1.0,
+     "acumulado": 9.95,
+     "necesario": null,
+     "pendientes": 0
+    }
+   },
+   "recomendaciones": [
+    "Prioriza Algebra Lineal: necesitas 5.46 en cada nota pendiente para aprobar la asignatura (nota final prevista: 6.79).",
+    "Ponte al día con las actividades: llevas 54 % entregadas (mediana 77 %).",
+    "Sube tu asistencia: estás en 61 % (mediana 87 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 7,
+   "dificultad_asignatura": 2,
+   "trabaja": 1,
+   "asignaturas_reprobadas_previas": 1,
+   "horas_estudio_semana": 18.2,
+   "asistencia_pct": 96,
+   "inasistencias": 1,
+   "actividades_completadas_pct": 75,
+   "ejercicios_correctos_pct": 69,
+   "horas_sueno": 4.1,
+   "dias_a_proxima_evaluacion": 24,
+   "jornada": "diurna",
+   "asignatura": "Materia inventada"
+  },
+  "notas": {
+   "Midterm": "F",
+   "Final": "D"
+  },
+  "esquema": "Letras A-F (40/60)",
+  "umbral": 0.3,
+  "crudo": {
+   "prob": 0.5993644260372971,
+   "reg_final_ref": 3.189451101757406,
+   "reg_siguiente_ref": null,
+   "cluster": 0
+  },
+  "salida": {
+   "asignatura": "Materia inventada",
+   "esquema": "Letras A-F (40/60)",
+   "cortes_conocidos": 2,
+   "etapa_modelo": 2,
+   "prob_riesgo": 1.0,
+   "nivel_riesgo": "alto",
+   "alerta": true,
+   "cluster": 0,
+   "perfil": "esfuerzo alto, baja comprensión",
+   "nota_final_prevista": 0.6,
+   "letra_prevista": "F",
+   "cortes_previstos": {},
+   "promedio_actual": 0.6,
+   "evaluado": 1.0,
+   "promedio_necesario_para_aprobar": null,
+   "por_corte": {
+    "Midterm": {
+     "promedio_actual": 0.0,
+     "evaluado": 1.0,
+     "acumulado": 0.0,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Final": {
+     "promedio_actual": 1.0,
+     "evaluado": 1.0,
+     "acumulado": 1.0,
+     "necesario": null,
+     "pendientes": 0
+    }
+   },
+   "recomendaciones": [
+    "Prioriza Materia inventada: la nota final ya está definida y no alcanza el aprobado.",
+    "Ponte al día con las actividades: llevas 75 % entregadas (mediana 77 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 10,
+   "trabaja": 0,
+   "asignaturas_reprobadas_previas": 2,
+   "horas_estudio_semana": 14.0,
+   "inasistencias": 12,
+   "actividades_completadas_pct": 100,
+   "ejercicios_correctos_pct": 59,
+   "comprension_tema": 1,
+   "horas_sueno": 6.0,
+   "dias_a_proxima_evaluacion": 30,
+   "asignatura": "Cálculo integral"
+  },
+  "notas": {
+   "Midterm": "D",
+   "Final": "A"
+  },
+  "esquema": "Letras A-F (40/60)",
+  "umbral": null,
+  "crudo": {
+   "prob": 0.4499767334725715,
+   "reg_final_ref": 3.4276431586541927,
+   "reg_siguiente_ref": null,
+   "cluster": 0
+  },
+  "salida": {
+   "asignatura": "Cálculo integral",
+   "esquema": "Letras A-F (40/60)",
+   "cortes_conocidos": 2,
+   "etapa_modelo": 2,
+   "prob_riesgo": 0.0,
+   "nivel_riesgo": "bajo",
+   "alerta": false,
+   "cluster": 0,
+   "perfil": "esfuerzo alto, baja comprensión",
+   "nota_final_prevista": 2.8,
+   "letra_prevista": "C",
+   "cortes_previstos": {},
+   "promedio_actual": 2.8,
+   "evaluado": 1.0,
+   "promedio_necesario_para_aprobar": null,
+   "por_corte": {
+    "Midterm": {
+     "promedio_actual": 1.0,
+     "evaluado": 1.0,
+     "acumulado": 1.0,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Final": {
+     "promedio_actual": 4.0,
+     "evaluado": 1.0,
+     "acumulado": 4.0,
+     "necesario": null,
+     "pendientes": 0
+    }
+   },
+   "recomendaciones": [
+    "Refuerza el tema con tutoría o asesoría del profesor: tu comprensión es 1/5 (mediana 3/5). Ya dedicas muchas horas: cambia el método (ejercicios guiados, explicar en voz alta) más que estudiar más."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 3,
+   "dificultad_asignatura": 2,
+   "trabaja": 0,
+   "horas_estudio_semana": 4.1,
+   "asistencia_pct": 41,
+   "inasistencias": 11,
+   "actividades_completadas_pct": 72,
+   "ejercicios_correctos_pct": 63,
+   "comprension_tema": 2,
+   "horas_sueno": 7.8,
+   "dias_a_proxima_evaluacion": 20,
+   "jornada": "diurna",
+   "asignatura": "Programacion I"
+  },
+  "notas": {
+   "Parcial 2": 0.13,
+   "Parcial 3": 4.21
+  },
+  "esquema": "0-10 (3 parciales iguales)",
+  "umbral": 0.5,
+  "crudo": {
+   "prob": 0.7759102049569812,
+   "reg_final_ref": 2.8516639207424905,
+   "reg_siguiente_ref": null,
+   "cluster": 1
+  },
+  "salida": {
+   "asignatura": "Programacion I",
+   "esquema": "0-10 (3 parciales iguales)",
+   "cortes_conocidos": 2,
+   "etapa_modelo": 2,
+   "prob_riesgo": 0.776,
+   "nivel_riesgo": "alto",
+   "alerta": true,
+   "cluster": 1,
+   "perfil": "pocas horas y baja constancia",
+   "nota_final_prevista": 5.7,
+   "letra_prevista": null,
+   "cortes_previstos": {
+    "Parcial 1": 10.0
+   },
+   "promedio_actual": 2.17,
+   "evaluado": 0.667,
+   "promedio_necesario_para_aprobar": 13.66,
+   "por_corte": {
+    "Parcial 1": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 6.0,
+     "pendientes": 1
+    },
+    "Parcial 2": {
+     "promedio_actual": 0.13,
+     "evaluado": 1.0,
+     "acumulado": 0.13,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Parcial 3": {
+     "promedio_actual": 4.21,
+     "evaluado": 1.0,
+     "acumulado": 4.21,
+     "necesario": null,
+     "pendientes": 0
+    }
+   },
+   "recomendaciones": [
+    "Prioriza Programacion I: ya no es posible aprobar solo con las notas pendientes; habla con el profesor.",
+    "Refuerza el tema con tutoría o asesoría del profesor: tu comprensión es 2/5 (mediana 3/5).",
+    "Sube tu asistencia: estás en 41 % (mediana 87 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 4,
+   "dificultad_asignatura": 4,
+   "asignaturas_reprobadas_previas": 1,
+   "inasistencias": 5,
+   "actividades_completadas_pct": 28,
+   "comprension_tema": 4,
+   "horas_sueno": 7.6,
+   "jornada": "nocturna"
+  },
+  "notas": {
+   "Parcial 1": 75.99,
+   "Parcial 2": 77.98,
+   "Final": 78.36
+  },
+  "esquema": "0-100 (25/25/50)",
+  "umbral": 0.3,
+  "crudo": {
+   "prob": 0.2625536333799734,
+   "reg_final_ref": 3.7360861179687603,
+   "reg_siguiente_ref": null,
+   "cluster": 1
+  },
+  "salida": {
+   "asignatura": null,
+   "esquema": "0-100 (25/25/50)",
+   "cortes_conocidos": 3,
+   "etapa_modelo": 2,
+   "prob_riesgo": 0.0,
+   "nivel_riesgo": "bajo",
+   "alerta": false,
+   "cluster": 1,
+   "perfil": "pocas horas y baja constancia",
+   "nota_final_prevista": 77.67,
+   "letra_prevista": null,
+   "cortes_previstos": {},
+   "promedio_actual": 77.67,
+   "evaluado": 1.0,
+   "promedio_necesario_para_aprobar": null,
+   "por_corte": {
+    "Parcial 1": {
+     "promedio_actual": 75.99,
+     "evaluado": 1.0,
+     "acumulado": 75.99,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Parcial 2": {
+     "promedio_actual": 77.98,
+     "evaluado": 1.0,
+     "acumulado": 77.98,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Final": {
+     "promedio_actual": 78.36,
+     "evaluado": 1.0,
+     "acumulado": 78.36,
+     "necesario": null,
+     "pendientes": 0
+    }
+   },
+   "recomendaciones": [
+    "Ponte al día con las actividades: llevas 28 % entregadas (mediana 77 %)."
+   ]
+  }
+ },
+ {
+  "registro": {
+   "semestre": 5,
+   "trabaja": 1,
+   "asignaturas_reprobadas_previas": 5,
+   "horas_estudio_semana": 7.2,
+   "asistencia_pct": 60,
+   "inasistencias": 13,
+   "actividades_completadas_pct": 30,
+   "ejercicios_correctos_pct": 51,
+   "comprension_tema": 3,
+   "dias_a_proxima_evaluacion": 27,
+   "jornada": "nocturna",
+   "asignatura": "Algebra Lineal"
+  },
+  "notas": {
+   "Parcial 1": 3.45,
+   "Parcial 2": 6.57
+  },
+  "esquema": "0-10 (3 parciales iguales)",
+  "umbral": null,
+  "crudo": {
+   "prob": 0.8262990659731376,
+   "reg_final_ref": 2.851037916563646,
+   "reg_siguiente_ref": null,
+   "cluster": 1
+  },
+  "salida": {
+   "asignatura": "Algebra Lineal",
+   "esquema": "0-10 (3 parciales iguales)",
+   "cortes_conocidos": 2,
+   "etapa_modelo": 2,
+   "prob_riesgo": 0.826,
+   "nivel_riesgo": "alto",
+   "alerta": true,
+   "cluster": 1,
+   "perfil": "pocas horas y baja constancia",
+   "nota_final_prevista": 5.7,
+   "letra_prevista": null,
+   "cortes_previstos": {
+    "Parcial 3": 7.09
+   },
+   "promedio_actual": 5.01,
+   "evaluado": 0.667,
+   "promedio_necesario_para_aprobar": 7.98,
+   "por_corte": {
+    "Parcial 1": {
+     "promedio_actual": 3.45,
+     "evaluado": 1.0,
+     "acumulado": 3.45,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Parcial 2": {
+     "promedio_actual": 6.57,
+     "evaluado": 1.0,
+     "acumulado": 6.57,
+     "necesario": null,
+     "pendientes": 0
+    },
+    "Parcial 3": {
+     "promedio_actual": null,
+     "evaluado": 0,
+     "acumulado": 0,
+     "necesario": 6.0,
+     "pendientes": 1
+    }
+   },
+   "recomendaciones": [
+    "Prioriza Algebra Lineal: necesitas 7.98 en cada nota pendiente para aprobar la asignatura (nota final prevista: 5.70).",
+    "Ponte al día con las actividades: llevas 30 % entregadas (mediana 77 %).",
+    "Sube tu asistencia: estás en 60 % (mediana 87 %)."
+   ]
+  }
+ }
+]

@@ -1,0 +1,534 @@
+{
+ "version": 1,
+ "tipo": "hibrido",
+ "umbral_prob": 0.5,
+ "accionables": [
+  "ejercicios_correctos_pct",
+  "comprension_tema",
+  "actividades_completadas_pct",
+  "asistencia_pct",
+  "horas_estudio_semana"
+ ],
+ "ref_train": {
+  "median": {
+   "ejercicios_correctos_pct": 53.9,
+   "comprension_tema": 3.0,
+   "actividades_completadas_pct": 77.2,
+   "asistencia_pct": 86.8,
+   "horas_estudio_semana": 7.0
+  },
+  "std": {
+   "ejercicios_correctos_pct": 17.17656384509516,
+   "comprension_tema": 1.0382854948080291,
+   "actividades_completadas_pct": 17.156264854366178,
+   "asistencia_pct": 8.97402341927492,
+   "horas_estudio_semana": 3.3129365357985336
+  }
+ },
+ "nombres_clusters": {
+  "0": "esfuerzo alto, baja comprensión",
+  "1": "pocas horas y baja constancia",
+  "2": "estudio constante y dominio"
+ },
+ "habitos": [
+  "horas_estudio_semana",
+  "asistencia_pct",
+  "actividades_completadas_pct",
+  "ejercicios_correctos_pct",
+  "comprension_tema"
+ ],
+ "kmeans": {
+  "medianas": [
+   7.0,
+   86.8,
+   77.2,
+   53.9,
+   3.0
+  ],
+  "media": [
+   6.957181515403829,
+   86.36829725228975,
+   76.37189841798501,
+   54.14533721898418,
+   2.8753122398001665
+  ],
+  "escala": [
+   3.266413183746392,
+   8.973089354904003,
+   17.154479138529503,
+   16.931737645831447,
+   1.023486884180734
+  ],
+  "centroides": [
+   [
+    0.6388700354137152,
+    0.5670725020072341,
+    0.4710720219074564,
+    -0.5880032011684034,
+    -0.46671520839126074
+   ],
+   [
+    -0.7357114648613535,
+    -0.7035410549291126,
+    -0.8495246179610634,
+    -0.31395151836668556,
+    -0.4680802486976093
+   ],
+   [
+    0.09163273379776435,
+    0.13162451428608798,
+    0.3732703036470752,
+    0.9024181124047991,
+    0.9342068268148861
+   ]
+  ]
+ },
+ "etapas": [
+  {
+   "etapa": 0,
+   "features": [
+    "semestre",
+    "creditos",
+    "dificultad_asignatura",
+    "trabaja",
+    "asignaturas_reprobadas_previas",
+    "horas_estudio_semana",
+    "asistencia_pct",
+    "inasistencias",
+    "actividades_completadas_pct",
+    "ejercicios_correctos_pct",
+    "comprension_tema",
+    "horas_sueno",
+    "dias_a_proxima_evaluacion",
+    "asignatura",
+    "jornada"
+   ],
+   "num": [
+    "semestre",
+    "creditos",
+    "dificultad_asignatura",
+    "trabaja",
+    "asignaturas_reprobadas_previas",
+    "horas_estudio_semana",
+    "asistencia_pct",
+    "inasistencias",
+    "actividades_completadas_pct",
+    "ejercicios_correctos_pct",
+    "comprension_tema",
+    "horas_sueno",
+    "dias_a_proxima_evaluacion"
+   ],
+   "imputer_num": [
+    3.0,
+    3.0,
+    4.0,
+    0.0,
+    0.0,
+    7.0,
+    86.8,
+    4.0,
+    77.2,
+    53.9,
+    3.0,
+    6.5,
+    15.0
+   ],
+   "cat": {
+    "asignatura": [
+     "Algebra Lineal",
+     "Bases de Datos",
+     "Calculo Diferencial",
+     "Estadistica",
+     "Estructuras de Datos",
+     "Etica Profesional",
+     "Fisica Mecanica",
+     "Ingenieria de Software",
+     "Ingles",
+     "Programacion I"
+    ],
+    "jornada": [
+     "diurna",
+     "nocturna"
+    ]
+   },
+   "km": {
+    "medianas": [
+     7.0,
+     86.8,
+     77.2,
+     53.9,
+     3.0
+    ],
+    "media": [
+     6.957181515403829,
+     86.36829725228975,
+     76.37189841798501,
+     54.14533721898418,
+     2.8753122398001665
+    ],
+    "escala": [
+     3.266413183746392,
+     8.973089354904003,
+     17.154479138529503,
+     16.931737645831447,
+     1.023486884180734
+    ],
+    "centroides": [
+     [
+      0.6388700354137152,
+      0.5670725020072342,
+      0.4710720219074564,
+      -0.5880032011684035,
+      -0.46671520839126074
+     ],
+     [
+      -0.7357114648613535,
+      -0.7035410549291125,
+      -0.8495246179610634,
+      -0.31395151836668556,
+      -0.4680802486976093
+     ],
+     [
+      0.09163273379776435,
+      0.131624514286088,
+      0.3732703036470752,
+      0.9024181124047987,
+      0.9342068268148861
+     ]
+    ]
+   },
+   "km_categorias": [
+    0,
+    1,
+    2
+   ],
+   "importancia": {
+    "asignaturas_reprobadas_previas": 0.17139156719280887,
+    "comprension_tema": 0.11870317273447965,
+    "ejercicios_correctos_pct": 0.07729086800489907,
+    "actividades_completadas_pct": 0.016185647515985814,
+    "dificultad_asignatura": 0.005975871541683109,
+    "horas_estudio_semana": 0.003335360165095702,
+    "dias_a_proxima_evaluacion": 0.001281049959645697,
+    "asistencia_pct": 0.0011440932189048403,
+    "creditos": 0.00019172513591427797,
+    "jornada": -2.8991448085324833e-06,
+    "semestre": -2.007572710951422e-05,
+    "trabaja": -0.00029479722216674276,
+    "horas_sueno": -0.0009725621517388428,
+    "asignatura": -0.0017531744291525374,
+    "inasistencias": -0.005867711263459608
+   },
+   "siguiente": "nota_corte1",
+   "bosques": {
+    "clf": "e0_clf",
+    "reg_final": "e0_reg_final",
+    "reg_siguiente": "e0_reg_siguiente"
+   }
+  },
+  {
+   "etapa": 1,
+   "features": [
+    "semestre",
+    "creditos",
+    "dificultad_asignatura",
+    "trabaja",
+    "asignaturas_reprobadas_previas",
+    "horas_estudio_semana",
+    "asistencia_pct",
+    "inasistencias",
+    "actividades_completadas_pct",
+    "ejercicios_correctos_pct",
+    "comprension_tema",
+    "nota_corte1",
+    "horas_sueno",
+    "dias_a_proxima_evaluacion",
+    "asignatura",
+    "jornada"
+   ],
+   "num": [
+    "semestre",
+    "creditos",
+    "dificultad_asignatura",
+    "trabaja",
+    "asignaturas_reprobadas_previas",
+    "horas_estudio_semana",
+    "asistencia_pct",
+    "inasistencias",
+    "actividades_completadas_pct",
+    "ejercicios_correctos_pct",
+    "comprension_tema",
+    "nota_corte1",
+    "horas_sueno",
+    "dias_a_proxima_evaluacion"
+   ],
+   "imputer_num": [
+    3.0,
+    3.0,
+    4.0,
+    0.0,
+    0.0,
+    7.0,
+    86.8,
+    4.0,
+    77.2,
+    53.9,
+    3.0,
+    3.64,
+    6.5,
+    15.0
+   ],
+   "cat": {
+    "asignatura": [
+     "Algebra Lineal",
+     "Bases de Datos",
+     "Calculo Diferencial",
+     "Estadistica",
+     "Estructuras de Datos",
+     "Etica Profesional",
+     "Fisica Mecanica",
+     "Ingenieria de Software",
+     "Ingles",
+     "Programacion I"
+    ],
+    "jornada": [
+     "diurna",
+     "nocturna"
+    ]
+   },
+   "km": {
+    "medianas": [
+     7.0,
+     86.8,
+     77.2,
+     53.9,
+     3.0
+    ],
+    "media": [
+     6.957181515403829,
+     86.36829725228975,
+     76.37189841798501,
+     54.14533721898418,
+     2.8753122398001665
+    ],
+    "escala": [
+     3.266413183746392,
+     8.973089354904003,
+     17.154479138529503,
+     16.931737645831447,
+     1.023486884180734
+    ],
+    "centroides": [
+     [
+      0.6388700354137153,
+      0.5670725020072341,
+      0.4710720219074564,
+      -0.5880032011684034,
+      -0.46671520839126074
+     ],
+     [
+      -0.7357114648613533,
+      -0.7035410549291125,
+      -0.8495246179610635,
+      -0.31395151836668556,
+      -0.4680802486976093
+     ],
+     [
+      0.09163273379776436,
+      0.131624514286088,
+      0.3732703036470753,
+      0.9024181124047987,
+      0.9342068268148861
+     ]
+    ]
+   },
+   "km_categorias": [
+    0,
+    1,
+    2
+   ],
+   "importancia": {
+    "asignaturas_reprobadas_previas": 0.12026409252682954,
+    "comprension_tema": 0.07231530616190081,
+    "nota_corte1": 0.05304377332544996,
+    "ejercicios_correctos_pct": 0.052900680733812544,
+    "actividades_completadas_pct": 0.01265677888537724,
+    "dificultad_asignatura": 0.004364698040217318,
+    "asistencia_pct": 0.0021423634318609277,
+    "creditos": 0.0018619627828687425,
+    "asignatura": 0.0009173032254397695,
+    "trabaja": 0.00021810248147866585,
+    "horas_sueno": 0.00020363048352157743,
+    "semestre": 0.0001564143290202935,
+    "horas_estudio_semana": -0.0005331747500669116,
+    "dias_a_proxima_evaluacion": -0.0010320623205469447,
+    "jornada": -0.0011659253568466975,
+    "inasistencias": -0.0015136050888260421
+   },
+   "siguiente": "nota_corte2",
+   "bosques": {
+    "clf": "e1_clf",
+    "reg_final": "e1_reg_final",
+    "reg_siguiente": "e1_reg_siguiente"
+   }
+  },
+  {
+   "etapa": 2,
+   "features": [
+    "semestre",
+    "creditos",
+    "dificultad_asignatura",
+    "trabaja",
+    "asignaturas_reprobadas_previas",
+    "horas_estudio_semana",
+    "asistencia_pct",
+    "inasistencias",
+    "actividades_completadas_pct",
+    "ejercicios_correctos_pct",
+    "comprension_tema",
+    "nota_corte1",
+    "nota_corte2",
+    "horas_sueno",
+    "dias_a_proxima_evaluacion",
+    "promedio_cortes",
+    "tendencia_notas",
+    "asignatura",
+    "jornada"
+   ],
+   "num": [
+    "semestre",
+    "creditos",
+    "dificultad_asignatura",
+    "trabaja",
+    "asignaturas_reprobadas_previas",
+    "horas_estudio_semana",
+    "asistencia_pct",
+    "inasistencias",
+    "actividades_completadas_pct",
+    "ejercicios_correctos_pct",
+    "comprension_tema",
+    "nota_corte1",
+    "nota_corte2",
+    "horas_sueno",
+    "dias_a_proxima_evaluacion",
+    "promedio_cortes",
+    "tendencia_notas"
+   ],
+   "imputer_num": [
+    3.0,
+    3.0,
+    4.0,
+    0.0,
+    0.0,
+    7.0,
+    86.8,
+    4.0,
+    77.2,
+    53.9,
+    3.0,
+    3.64,
+    3.65,
+    6.5,
+    15.0,
+    3.65,
+    0.0
+   ],
+   "cat": {
+    "asignatura": [
+     "Algebra Lineal",
+     "Bases de Datos",
+     "Calculo Diferencial",
+     "Estadistica",
+     "Estructuras de Datos",
+     "Etica Profesional",
+     "Fisica Mecanica",
+     "Ingenieria de Software",
+     "Ingles",
+     "Programacion I"
+    ],
+    "jornada": [
+     "diurna",
+     "nocturna"
+    ]
+   },
+   "km": {
+    "medianas": [
+     7.0,
+     86.8,
+     77.2,
+     53.9,
+     3.0
+    ],
+    "media": [
+     6.957181515403829,
+     86.36829725228975,
+     76.37189841798501,
+     54.14533721898418,
+     2.8753122398001665
+    ],
+    "escala": [
+     3.266413183746392,
+     8.973089354904003,
+     17.154479138529503,
+     16.931737645831447,
+     1.023486884180734
+    ],
+    "centroides": [
+     [
+      0.6388700354137153,
+      0.5670725020072342,
+      0.47107202190745634,
+      -0.5880032011684034,
+      -0.4667152083912606
+     ],
+     [
+      -0.7357114648613535,
+      -0.7035410549291125,
+      -0.8495246179610634,
+      -0.31395151836668556,
+      -0.4680802486976094
+     ],
+     [
+      0.09163273379776439,
+      0.131624514286088,
+      0.3732703036470753,
+      0.9024181124047987,
+      0.9342068268148861
+     ]
+    ]
+   },
+   "km_categorias": [
+    0,
+    1,
+    2
+   ],
+   "importancia": {
+    "promedio_cortes": 0.06708531889433118,
+    "asignaturas_reprobadas_previas": 0.05125092812801326,
+    "nota_corte2": 0.040601208955193334,
+    "comprension_tema": 0.03425850146181044,
+    "ejercicios_correctos_pct": 0.020403736531151927,
+    "nota_corte1": 0.01747092690579365,
+    "actividades_completadas_pct": 0.006384942786282677,
+    "dificultad_asignatura": 0.0030793301855145394,
+    "tendencia_notas": 0.0029719692006203503,
+    "creditos": 0.002305453661922996,
+    "asistencia_pct": 0.001920981657003673,
+    "horas_sueno": 0.0005619194256670012,
+    "dias_a_proxima_evaluacion": 0.0005536840960074895,
+    "semestre": 0.0004187143774568858,
+    "jornada": 0.00012767338082146916,
+    "asignatura": -4.345958431311026e-05,
+    "trabaja": -0.00031933530203541726,
+    "inasistencias": -0.0007772541248689425,
+    "horas_estudio_semana": -0.0013247092927087035
+   },
+   "siguiente": null,
+   "bosques": {
+    "clf": "e2_clf",
+    "reg_final": "e2_reg_final",
+    "reg_siguiente": null
+   }
+  }
+ ]
+}
