@@ -95,10 +95,11 @@ Regenerar las capturas de la tienda: `tools/capturas.sh`.
 
 ## Publicación (CI/CD)
 
-- **CI** (`.github/workflows/ci.yml`): `flutter analyze` y `flutter test` en cada push.
+- **CI** (`.github/workflows/ci.yml`): `flutter analyze`, `flutter test` y compilación del AAB en cada push.
 - **Release** (`.github/workflows/release.yml`): en cada tag `v*` compila el APK y el AAB firmados y los publica como Release.
   La firma se lee de los secretos `ANDROID_KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS` y `KEY_PASSWORD`.
   El `versionCode` se calcula del tag (`v1.2.3` → `10203`).
+- **APK de prueba** (`.github/workflows/prueba.yml`): se lanza a mano en *Actions → APK de prueba → Run workflow* y publica un APK en *Releases* como *pre-release* para instalarlo en el teléfono. Usa la clave de subida si los secretos existen; si no, la de depuración.
 
 El keystore y las contraseñas **nunca** se suben al repositorio (ver `.gitignore`).
 
