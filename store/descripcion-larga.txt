@@ -1,0 +1,32 @@
+StudySmart te dice cuánto necesitas sacar en lo que te falta para aprobar cada materia, y te avisa a tiempo cuando una asignatura está en riesgo.
+
+Es la versión móvil de StudySmart para escritorio. Usa la misma calculadora y el mismo modelo de predicción, y funciona completamente sin internet.
+
+CALCULADORA DE NOTA NECESARIA
+• Ingresa las notas que ya tienes y deja vacío lo que falta: StudySmart calcula la nota que necesitas en cada evaluación pendiente.
+• Escalas 0-5, 0-10, 0-20, 0-100 y letras A-F.
+• Cortes, parciales o seguimientos con sus pesos, y componentes dentro de cada corte (lectura previa, proyecto, actividades…).
+• Crea tu propia escala con los porcentajes de tu universidad o colegio.
+• Ves al instante tu promedio actual, cuánto llevas calificado y el estado de cada corte.
+
+RIESGO ACADÉMICO
+• Un modelo de aprendizaje automático (Random Forest) estima la probabilidad de perder la materia y tu nota final prevista.
+• Indicador visual de riesgo bajo, medio o alto, con un umbral que puedes ajustar.
+• Mientras más hábitos registres (horas de estudio, asistencia, actividades entregadas, ejercicios correctos, comprensión del tema), mejor es la estimación.
+
+MIS MATERIAS
+• Todas tus materias ordenadas de mayor a menor riesgo, para que sepas a cuál dedicarle tiempo primero.
+
+RECOMENDACIONES
+• Consejos concretos según tus hábitos: qué reforzar, cuánto necesitas y cuándo conviene hablar con el profesor.
+
+PRIVADA POR DISEÑO
+• Funciona sin conexión a internet.
+• Sin cuentas, sin registro, sin anuncios y sin analítica.
+• Tus notas se guardan solo en tu teléfono y puedes borrarlas cuando quieras desde Ajustes.
+
+OTROS DETALLES
+• Tema claro y oscuro.
+• Tus notas se guardan por escala: si cambias de escala, no pierdes las de la otra.
+
+Importante: las predicciones son orientativas. El modelo se entrenó con datos simulados de estudiantes y no reemplaza la información oficial de tu institución.
