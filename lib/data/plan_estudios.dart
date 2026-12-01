@@ -1,0 +1,46 @@
+/// Plan de estudios (data/plan_estudios.csv de la versión de escritorio).
+/// `equivalente` es el nombre de la asignatura que conoce el modelo, si existe.
+library;
+
+import '../domain/entidades/asignatura_plan.dart';
+
+const planEstudios = <AsignaturaPlan>[
+  AsignaturaPlan(semestre: 1, nombre: 'Algoritmo y programación', dificultad: 3),
+  AsignaturaPlan(semestre: 1, nombre: 'Precálculo', dificultad: 4),
+  AsignaturaPlan(semestre: 1, nombre: 'Comunicación oral y escrita', dificultad: 1),
+  AsignaturaPlan(semestre: 1, nombre: 'Proyecto de vida', dificultad: 1),
+  AsignaturaPlan(semestre: 1, nombre: 'Ambiente y desarrollo', dificultad: 1),
+  AsignaturaPlan(semestre: 2, nombre: 'Programación I', dificultad: 3, equivalente: 'Programacion I'),
+  AsignaturaPlan(semestre: 2, nombre: 'Cultura y deporte', dificultad: 1),
+  AsignaturaPlan(semestre: 2, nombre: 'Álgebra lineal', dificultad: 4, equivalente: 'Algebra Lineal'),
+  AsignaturaPlan(semestre: 2, nombre: 'Cálculo diferencial', dificultad: 5, equivalente: 'Calculo Diferencial'),
+  AsignaturaPlan(semestre: 2, nombre: 'Física mecánica y laboratorio', dificultad: 5, equivalente: 'Fisica Mecanica'),
+  AsignaturaPlan(semestre: 2, nombre: 'Electiva libre sociohumanística I', dificultad: 1),
+  AsignaturaPlan(semestre: 3, nombre: 'Programación II', dificultad: 4),
+  AsignaturaPlan(semestre: 3, nombre: 'Estadística', dificultad: 4, equivalente: 'Estadistica'),
+  AsignaturaPlan(semestre: 3, nombre: 'Cálculo integral', dificultad: 5),
+  AsignaturaPlan(semestre: 3, nombre: 'Física eléctrica y laboratorio', dificultad: 5),
+  AsignaturaPlan(semestre: 3, nombre: 'Seminario investigativo', dificultad: 2),
+  AsignaturaPlan(semestre: 3, nombre: 'Inglés I', dificultad: 2, equivalente: 'Ingles'),
+  AsignaturaPlan(semestre: 4, nombre: 'Cálculo de varias variables', dificultad: 5),
+  AsignaturaPlan(semestre: 4, nombre: 'Estructuras de datos aplicada', dificultad: 4, equivalente: 'Estructuras de Datos'),
+  AsignaturaPlan(semestre: 4, nombre: 'Desarrollo de software I', dificultad: 3),
+  AsignaturaPlan(semestre: 4, nombre: 'Base de datos I', dificultad: 3, equivalente: 'Bases de Datos'),
+  AsignaturaPlan(semestre: 4, nombre: 'Electiva libre sociohumanística II', dificultad: 1),
+  AsignaturaPlan(semestre: 4, nombre: 'Comunicación de datos', dificultad: 3),
+  AsignaturaPlan(semestre: 4, nombre: 'Inglés II', dificultad: 2, equivalente: 'Ingles'),
+  AsignaturaPlan(semestre: 5, nombre: 'Ecuaciones diferenciales', dificultad: 5),
+  AsignaturaPlan(semestre: 5, nombre: 'Bases de datos II', dificultad: 3),
+  AsignaturaPlan(semestre: 5, nombre: 'Desarrollo de software II', dificultad: 3),
+  AsignaturaPlan(semestre: 5, nombre: 'Visualización de datos I', dificultad: 3),
+  AsignaturaPlan(semestre: 5, nombre: 'Redes de computadoras', dificultad: 3),
+  AsignaturaPlan(semestre: 5, nombre: 'Electiva I', dificultad: 2),
+  AsignaturaPlan(semestre: 5, nombre: 'Inglés III', dificultad: 2, equivalente: 'Ingles'),
+  AsignaturaPlan(semestre: 6, nombre: 'Matemáticas discretas', dificultad: 4),
+  AsignaturaPlan(semestre: 6, nombre: 'Minería de datos I', dificultad: 4),
+  AsignaturaPlan(semestre: 6, nombre: 'Ingeniería de software', dificultad: 3, equivalente: 'Ingenieria de Software'),
+  AsignaturaPlan(semestre: 6, nombre: 'Competencias ciudadanas', dificultad: 1),
+  AsignaturaPlan(semestre: 6, nombre: 'Innovación y emprendimiento', dificultad: 2),
+  AsignaturaPlan(semestre: 6, nombre: 'Electiva II', dificultad: 2),
+  AsignaturaPlan(semestre: 6, nombre: 'Inglés IV', dificultad: 2, equivalente: 'Ingles'),
+];
