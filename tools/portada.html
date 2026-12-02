@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<!-- Portada del README: se renderiza con tools/portada.js (1600x900). -->
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { width: 1600px; height: 900px; overflow: hidden; font-family: Inter, Roboto, 'DejaVu Sans', sans-serif;
+    background: radial-gradient(circle at 88% 8%, rgba(245,183,0,.28), transparent 38%),
+                radial-gradient(circle at 8% 100%, rgba(80,104,220,.35), transparent 45%), #141C40; color: #fff; }
+  .texto { position: absolute; left: 90px; top: 150px; width: 660px; }
+  .marca { display: flex; align-items: center; gap: 22px; }
+  .marca svg { width: 104px; height: 104px; border-radius: 26px; background: #1F2A5C; box-shadow: 0 0 0 2px #2E3A73; }
+  h1 { font-size: 92px; font-weight: 800; letter-spacing: -2px; }
+  .lema { font-size: 40px; font-weight: 700; color: #F5B700; margin: 26px 0 22px; line-height: 1.15; }
+  .puntos { font-size: 25px; color: #CBD3F0; line-height: 1.7; }
+  .puntos b { color: #fff; }
+  .chips { margin-top: 30px; display: flex; gap: 12px; flex-wrap: wrap; }
+  .chip { border: 1.5px solid #3A4785; background: #1F2A5C; padding: 8px 18px; border-radius: 999px; font-size: 20px; color: #E6EBF8; }
+  .tel { position: absolute; width: 330px; height: 660px; border-radius: 44px; background: #0E1430; padding: 12px;
+    box-shadow: 0 30px 80px rgba(0,0,0,.55), 0 0 0 1.5px #3A4785; }
+  .tel img { width: 100%; height: 100%; object-fit: cover; object-position: top; border-radius: 34px; display: block; }
+  .t1 { left: 800px; top: 160px; transform: rotate(-6deg); }
+  .t2 { left: 1040px; top: 110px; z-index: 2; }
+  .t3 { left: 1270px; top: 170px; transform: rotate(6deg); }
+</style></head>
+<body>
+  <div class="texto">
+    <div class="marca"><svg viewBox="0 0 256 256"><g transform="translate(128 128) scale(1.05) translate(-129 -117)"><g id="g">
+    <path d="M50 92 L100 60 L136 80 L184 46" fill="none" stroke="#F5B700" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M168 32 L206 26 L196 63 Z" fill="#F5B700" stroke="#F5B700" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M48 108 L125 124 L125 208 L48 192 Z" fill="#FFFFFF"/>
+    <path d="M133 124 L210 108 L210 192 L133 208 Z" fill="#E6EBF8"/>
+    <g stroke="#A9B0C8" stroke-width="5" stroke-linecap="round">
+      <path d="M62 131 L111 141"/><path d="M62 149 L111 159"/><path d="M62 167 L111 177"/>
+      <path d="M147 141 L196 131"/><path d="M147 159 L196 149"/><path d="M147 177 L196 167"/>
+    </g>
+  </g></g>
+</svg><h1>StudySmart</h1></div>
+    <div class="lema">Sabe cuánto necesitas<br>para aprobar</div>
+    <div class="puntos">
+      <b>Nota necesaria</b> en cualquier escala<br>
+      <b>Riesgo académico</b> con Machine Learning, sin internet<br>
+      <b>Modo guiado</b> y soporte por WhatsApp
+    </div>
+    <div class="chips"><span class="chip">Flutter</span><span class="chip">Random Forest</span><span class="chip">Offline</span><span class="chip">Privado</span></div>
+  </div>
+  <div class="tel t1"><img src="../store/capturas/02-mi-asignatura.png"></div>
+  <div class="tel t2"><img src="../store/capturas/01-inicio.png"></div>
+  <div class="tel t3"><img src="../store/capturas/09-modo-oscuro.png"></div>
+</body></html>

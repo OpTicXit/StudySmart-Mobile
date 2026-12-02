@@ -1,6 +1,6 @@
-Primera versión de StudySmart para Android:
-• Calculadora de nota necesaria con escalas 0-5, 0-10, 0-20, 0-100 y letras.
-• Escalas personalizadas con cortes y componentes.
-• Riesgo académico y nota final prevista, sin internet.
-• Lista de materias por prioridad y recomendaciones.
-• Tema claro y oscuro.
+Novedades de StudySmart 1.1:
+• Nueva pestaña Inicio: resumen del semestre, materia prioritaria y accesos rápidos.
+• Modo guiado: consejos en cada pantalla y un asistente paso a paso.
+• Soporte directo por WhatsApp desde la app.
+• Buscar actualizaciones y pantalla de novedades.
+• El logo de StudySmart dentro de la app.

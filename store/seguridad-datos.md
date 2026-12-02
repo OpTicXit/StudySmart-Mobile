@@ -1,6 +1,8 @@
 # Formulario «Seguridad de los datos» (Play Console → Contenido de la app)
 
-StudySmart no tiene servidores, cuentas, anuncios ni analítica, y no declara el permiso de INTERNET en la versión de release.
+StudySmart no tiene servidores, cuentas, anuncios ni analítica, y la variante de Google Play (`--flavor play`, el AAB que se sube) no declara el permiso de INTERNET. La variante de GitHub sí lo declara, solo para su actualizador, y no se sube a Play.
+
+El soporte por WhatsApp abre otra app con un mensaje que el usuario decide si envía; StudySmart no transmite nada, así que no cuenta como recopilación.
 
 | Pregunta | Respuesta |
 |----------|-----------|
