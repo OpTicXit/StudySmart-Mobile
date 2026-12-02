@@ -1,0 +1,20 @@
+[
+  {
+    "version": "1.1.0",
+    "fecha": "2026-12-02",
+    "cambios": [
+      "Nueva pestaña Inicio: tu resumen del semestre, la materia más en riesgo y accesos directos.",
+      "Modo guiado: un asistente paso a paso y consejos en cada pantalla.",
+      "Soporte por WhatsApp con el mensaje listo.",
+      "Buscar actualizaciones desde Ajustes y esta pantalla de novedades después de cada actualización.",
+      "El logo de StudySmart ahora también está dentro de la app."
+    ]
+  },
+  {
+    "version": "1.0.0",
+    "fecha": "2026-12-01",
+    "cambios": [
+      "Primera versión: calculadora de nota necesaria, riesgo académico sin internet, Mis materias y recomendaciones."
+    ]
+  }
+]

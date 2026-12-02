@@ -2,6 +2,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../data/cargador_modelo.dart';
 import '../domain/calificacion/esquema.dart';
+import '../domain/actualizaciones/novedades.dart';
+import '../domain/actualizaciones/servicio_actualizaciones.dart';
 import '../domain/entidades/ajustes.dart';
 import '../domain/entidades/materia.dart';
 import '../domain/repositorios.dart';
@@ -114,3 +116,14 @@ final materiasPorRiesgoProvider = Provider<List<(Materia, Prediccion?)>>((ref) {
   lista.sort((a, b) => (b.$2?.probRiesgo ?? -1).compareTo(a.$2?.probRiesgo ?? -1));
   return lista;
 });
+
+// --- actualizaciones y novedades ---
+final servicioActualizacionesProvider = Provider<ServicioActualizaciones>((_) => throw UnimplementedError());
+
+final actualizacionProvider =
+    FutureProvider<EstadoActualizacion>((ref) => ref.watch(servicioActualizacionesProvider).buscar());
+
+final versionProvider = FutureProvider<(String, String)>((ref) => ref.watch(servicioActualizacionesProvider).versionActual());
+
+/// Se sobrescribe en main() con assets/novedades.json.
+final novedadesProvider = FutureProvider<List<Novedad>>((ref) async => const []);

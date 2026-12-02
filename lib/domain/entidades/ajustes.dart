@@ -34,6 +34,8 @@ class Ajustes {
     this.tema = ModoTema.sistema,
     this.onboardingVisto = false,
     this.perfil = const PerfilEstudiante(),
+    this.modoGuiado = false,
+    this.ultimaVersionVista,
   });
 
   /// Nombre del esquema activo (predefinido o personalizado).
@@ -45,6 +47,12 @@ class Ajustes {
   final ModoTema tema;
   final bool onboardingVisto;
   final PerfilEstudiante perfil;
+
+  /// Asistente paso a paso y consejos en cada pantalla.
+  final bool modoGuiado;
+
+  /// "nombre+compilación" de la última versión cuyas novedades vio el usuario.
+  final String? ultimaVersionVista;
 
   Map<String, Esquema> get todosLosEsquemas => {
         ...esquemasPredefinidos,
@@ -60,6 +68,8 @@ class Ajustes {
     ModoTema? tema,
     bool? onboardingVisto,
     PerfilEstudiante? perfil,
+    bool? modoGuiado,
+    String? ultimaVersionVista,
   }) =>
       Ajustes(
         esquema: esquema ?? this.esquema,
@@ -68,6 +78,8 @@ class Ajustes {
         tema: tema ?? this.tema,
         onboardingVisto: onboardingVisto ?? this.onboardingVisto,
         perfil: perfil ?? this.perfil,
+        modoGuiado: modoGuiado ?? this.modoGuiado,
+        ultimaVersionVista: ultimaVersionVista ?? this.ultimaVersionVista,
       );
 
   Map<String, dynamic> toJson() => {
@@ -77,6 +89,8 @@ class Ajustes {
         'tema': tema.name,
         'onboarding': onboardingVisto,
         'perfil': perfil.toJson(),
+        'guiado': modoGuiado,
+        'version': ultimaVersionVista,
       };
 
   factory Ajustes.fromJson(Map<String, dynamic> j) {
@@ -95,6 +109,8 @@ class Ajustes {
       tema: ModoTema.values.asNameMap()[j['tema']] ?? ModoTema.sistema,
       onboardingVisto: j['onboarding'] as bool? ?? false,
       perfil: PerfilEstudiante.fromJson(Map<String, dynamic>.from((j['perfil'] as Map?) ?? const {})),
+      modoGuiado: j['guiado'] as bool? ?? false,
+      ultimaVersionVista: j['version'] as String?,
     );
   }
 }
