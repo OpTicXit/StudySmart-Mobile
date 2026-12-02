@@ -1,11 +1,14 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:package_info_plus/package_info_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../../core/formato.dart';
 import '../../domain/entidades/ajustes.dart';
+import '../../data/actualizaciones.dart';
+import '../guiado/asistente_page.dart';
+import '../novedades/novedades_page.dart';
 import '../providers.dart';
+import '../soporte/soporte_page.dart';
 import 'esquema_editor_page.dart';
 
 const urlPrivacidad = 'https://opticxit.github.io/StudySmart-Mobile/privacy.html';
@@ -27,6 +30,28 @@ class AjustesPage extends ConsumerWidget {
       body: ListView(
         padding: const EdgeInsets.only(bottom: 32),
         children: [
+          titulo('Ayuda'),
+          SwitchListTile(
+            secondary: const Icon(Icons.assistant_outlined),
+            title: const Text('Modo guiado'),
+            subtitle: const Text('Consejos en cada pantalla y un asistente paso a paso.'),
+            value: a.modoGuiado,
+            onChanged: (v) => n.actualizar((x) => x.copyWith(modoGuiado: v)),
+          ),
+          ListTile(
+            leading: const Icon(Icons.map_outlined),
+            title: const Text('Asistente'),
+            subtitle: const Text('Te lleva paso a paso según lo que quieras hacer.'),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => Navigator.push(context, MaterialPageRoute<void>(builder: (_) => const AsistentePage())),
+          ),
+          ListTile(
+            leading: const Icon(Icons.support_agent),
+            title: const Text('Soporte por WhatsApp'),
+            subtitle: const Text(numeroSoporteVisible),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => Navigator.push(context, MaterialPageRoute<void>(builder: (_) => const SoportePage())),
+          ),
           titulo('Calificación'),
           ListTile(
             leading: const Icon(Icons.straighten),
@@ -113,7 +138,9 @@ class AjustesPage extends ConsumerWidget {
           ListTile(
             leading: const Icon(Icons.phonelink_lock),
             title: const Text('Tus datos no salen del teléfono'),
-            subtitle: const Text('Sin cuentas, sin internet, sin anuncios ni analítica.'),
+            subtitle: Text(esVarianteGithub
+                ? 'Sin cuentas, sin anuncios ni analítica. Solo se conecta a GitHub para buscar actualizaciones.'
+                : 'Sin cuentas, sin internet, sin anuncios ni analítica.'),
           ),
           ListTile(
             leading: const Icon(Icons.policy_outlined),
@@ -128,15 +155,26 @@ class AjustesPage extends ConsumerWidget {
             onTap: () => _borrarTodo(context, ref),
           ),
           titulo('Acerca de'),
-          FutureBuilder<PackageInfo>(
-            future: PackageInfo.fromPlatform(),
-            builder: (_, s) => ListTile(
-              leading: const Icon(Icons.info_outline),
-              title: const Text('StudySmart'),
-              subtitle: Text('Versión ${s.data?.version ?? ''}\n'
-                  'Las predicciones son orientativas: el modelo se entrenó con datos simulados.'),
-              isThreeLine: true,
-            ),
+          ListTile(
+            leading: const Icon(Icons.system_update),
+            title: const Text('Buscar actualizaciones'),
+            subtitle: Text(switch (ref.watch(versionProvider).value) {
+              (final v, final b) => 'Versión $v ($b)',
+              null => 'Versión…',
+            }),
+            onTap: () => buscarActualizaciones(context, ref),
+          ),
+          ListTile(
+            leading: const Icon(Icons.celebration_outlined),
+            title: const Text('Novedades'),
+            subtitle: const Text('Qué trae cada versión'),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => Navigator.push(context, MaterialPageRoute<void>(builder: (_) => const NovedadesPage())),
+          ),
+          const ListTile(
+            leading: Icon(Icons.info_outline),
+            title: Text('Sobre las predicciones'),
+            subtitle: Text('Son orientativas: el modelo se entrenó con datos simulados.'),
           ),
         ],
       ),

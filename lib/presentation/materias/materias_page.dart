@@ -7,6 +7,7 @@ import '../../domain/riesgo/recomendador.dart';
 import '../asignatura/asignatura_page.dart';
 import '../comun/indicador_riesgo.dart';
 import '../comun/textos.dart';
+import '../guiado/consejo.dart';
 import '../providers.dart';
 
 /// Mis materias: ordenadas de mayor a menor riesgo para decidir a cuál dedicarle tiempo.
@@ -38,6 +39,7 @@ class MateriasPage extends ConsumerWidget {
           : ListView(
               padding: const EdgeInsets.fromLTRB(16, 8, 16, 96),
               children: [
+                const ConsejoGuiado('La barra de color es el riesgo de perder cada materia. Toca una para abrirla y escribir sus notas.'),
                 Text('Ordenadas de mayor a menor riesgo: dedica primero tu tiempo a las de arriba.',
                     style: t.textTheme.bodyMedium),
                 const SizedBox(height: 12),
@@ -53,7 +55,7 @@ class MateriasPage extends ConsumerWidget {
                       borderRadius: BorderRadius.circular(20),
                       onTap: () {
                         ref.read(seleccionProvider.notifier).set(m.id);
-                        ref.read(pestanaProvider.notifier).set(0);
+                        ref.read(pestanaProvider.notifier).set(1);
                       },
                       child: Padding(
                         padding: const EdgeInsets.all(16),
