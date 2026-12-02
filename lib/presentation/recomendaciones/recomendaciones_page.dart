@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../comun/indicador_riesgo.dart';
+import '../guiado/consejo.dart';
 import '../providers.dart';
 
 /// Recomendaciones de cada materia (misma lógica que recomendar.py), por prioridad.
@@ -25,6 +26,7 @@ class RecomendacionesPage extends ConsumerWidget {
           : ListView(
               padding: const EdgeInsets.all(16),
               children: [
+                const ConsejoGuiado('Estos consejos salen de tus notas y hábitos. Mientras más datos llenes en "Mi asignatura", más precisos son.'),
                 for (final (m, p) in lista)
                   if (p != null) ...[
                     Card(

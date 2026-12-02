@@ -9,6 +9,7 @@ import '../../domain/riesgo/recomendador.dart';
 import '../comun/campo_nota.dart';
 import '../comun/indicador_riesgo.dart';
 import '../comun/textos.dart';
+import '../guiado/consejo.dart';
 import '../providers.dart';
 import 'materia_form_page.dart';
 
@@ -50,6 +51,8 @@ class AsignaturaPage extends ConsumerWidget {
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 96),
         children: [
+          const ConsejoGuiado('Escribe en cada corte las notas que ya tienes y deja vacío lo pendiente. '
+              'Arriba verás cuánto necesitas para aprobar.'),
           Text('Escala: ${esq.nombre}', style: Theme.of(context).textTheme.bodySmall),
           const SizedBox(height: 8),
           _TarjetaResultado(esq: esq, notas: notas),

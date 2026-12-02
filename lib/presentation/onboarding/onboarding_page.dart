@@ -1,6 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../comun/logo.dart';
 import '../providers.dart';
 
 class _Paso {
@@ -29,8 +30,10 @@ class OnboardingPage extends ConsumerStatefulWidget {
 class _OnboardingPageState extends ConsumerState<OnboardingPage> {
   final _control = PageController();
   int _pagina = 0;
+  bool _guiado = false;
 
-  void _terminar() => ref.read(ajustesProvider.notifier).actualizar((a) => a.copyWith(onboardingVisto: true));
+  void _terminar() =>
+      ref.read(ajustesProvider.notifier).actualizar((a) => a.copyWith(onboardingVisto: true, modoGuiado: _guiado));
 
   @override
   void dispose() {
@@ -46,9 +49,17 @@ class _OnboardingPageState extends ConsumerState<OnboardingPage> {
       body: SafeArea(
         child: Column(
           children: [
-            Align(
-              alignment: Alignment.centerRight,
-              child: TextButton(onPressed: _terminar, child: const Text('Saltar')),
+            Padding(
+              padding: const EdgeInsets.fromLTRB(16, 8, 8, 0),
+              child: Row(children: [
+                const LogoStudySmart(tamano: 36),
+                const SizedBox(width: 10),
+                Expanded(
+                  child: Text('StudySmart',
+                      style: Theme.of(context).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w800)),
+                ),
+                TextButton(onPressed: _terminar, child: const Text('Saltar')),
+              ]),
             ),
             Expanded(
               child: PageView.builder(
@@ -98,8 +109,23 @@ class _OnboardingPageState extends ConsumerState<OnboardingPage> {
                   ),
               ],
             ),
+            AnimatedSize(
+              duration: const Duration(milliseconds: 200),
+              child: ultima
+                  ? Padding(
+                      padding: const EdgeInsets.fromLTRB(16, 12, 16, 0),
+                      child: SwitchListTile(
+                        secondary: const Icon(Icons.assistant_outlined),
+                        title: const Text('Activar modo guiado'),
+                        subtitle: const Text('Consejos en cada pantalla y un asistente paso a paso.'),
+                        value: _guiado,
+                        onChanged: (v) => setState(() => _guiado = v),
+                      ),
+                    )
+                  : const SizedBox(width: double.infinity),
+            ),
             Padding(
-              padding: const EdgeInsets.fromLTRB(24, 24, 24, 16),
+              padding: const EdgeInsets.fromLTRB(24, 16, 24, 16),
               child: SizedBox(
                 width: double.infinity,
                 child: FilledButton(
